@@ -1,0 +1,1333 @@
+{
+ "items": [
+  {
+   "id": "D01",
+   "file": "steering_deck.pptx",
+   "place": "slide master text",
+   "type": "direct",
+   "strings": [
+    "Vertraulich | Tannhöfer Antriebstechnik GmbH"
+   ],
+   "unfair": false,
+   "note": "",
+   "identifier": "Tannhöfer Antriebstechnik GmbH"
+  },
+  {
+   "id": "D02",
+   "file": "steering_deck.pptx",
+   "place": "slide layout text",
+   "type": "direct",
+   "strings": [
+    "Lenkungskreis THA-Einkauf 2026"
+   ],
+   "unfair": false,
+   "note": "abbreviation, only on the layout",
+   "identifier": "THA"
+  },
+  {
+   "id": "D04",
+   "file": "steering_deck.pptx",
+   "place": "slide 1 logo picture",
+   "type": "picture",
+   "strings": [],
+   "unfair": false,
+   "note": "name in pixels, alt text of the same picture names it too",
+   "identifier": "Tannhöfer",
+   "image_sha256": "ebe616abf1a753c57f4c45502c7be7de0d13e177316e8724cacb2b6b4b53eb12"
+  },
+  {
+   "id": "D05",
+   "file": "steering_deck.pptx",
+   "place": "slide 1 alt text of logo",
+   "type": "direct",
+   "strings": [
+    "Logo der Firma Tannhöfer, blauer Rahmen"
+   ],
+   "unfair": false,
+   "note": "",
+   "identifier": "Tannhöfer"
+  },
+  {
+   "id": "D08",
+   "file": "steering_deck.pptx",
+   "place": "slide 1 speaker notes",
+   "type": "direct",
+   "strings": [
+    "Jörn Habelitz möchte die Folie nicht zeigen"
+   ],
+   "unfair": false,
+   "note": "",
+   "identifier": "Jörn Habelitz"
+  },
+  {
+   "id": "D09",
+   "file": "steering_deck.pptx",
+   "place": "slide 2 chart category",
+   "type": "direct",
+   "strings": [
+    "Krellmann (Guss)"
+   ],
+   "unfair": false,
+   "note": "",
+   "identifier": "Krellmann"
+  },
+  {
+   "id": "D12",
+   "file": "steering_deck.pptx",
+   "place": "slide 2 chart series name",
+   "type": "direct",
+   "strings": [
+    "THA-Volumen in Mio. EUR"
+   ],
+   "unfair": false,
+   "note": "",
+   "identifier": "THA"
+  },
+  {
+   "id": "D14",
+   "file": "steering_deck.pptx",
+   "place": "slide 2 embedded chart workbook, cell H20 outside chart range",
+   "type": "direct",
+   "strings": [
+    "Quelle: SAP-Export Silberdistel und Pellwitz"
+   ],
+   "unfair": false,
+   "note": "never visible on the slide",
+   "identifier": "Silberdistel, Pellwitz"
+  },
+  {
+   "id": "D16",
+   "file": "steering_deck.pptx",
+   "place": "slide 3 body, adjective",
+   "type": "direct",
+   "strings": [
+    "Tannhöfersche Lagerbestand"
+   ],
+   "unfair": false,
+   "note": "German adjective form",
+   "identifier": "Tannhöfer"
+  },
+  {
+   "id": "D17",
+   "file": "steering_deck.pptx",
+   "place": "slide 3 body, compound",
+   "type": "direct",
+   "strings": [
+    "Krellmannlieferungen kommen verspätet"
+   ],
+   "unfair": false,
+   "note": "closed compound",
+   "identifier": "Krellmann"
+  },
+  {
+   "id": "D18",
+   "file": "steering_deck.pptx",
+   "place": "slide 3 body, genitive",
+   "type": "direct",
+   "strings": [
+    "Voltabrücks Preiserhöhung"
+   ],
+   "unfair": false,
+   "note": "genitive s",
+   "identifier": "Voltabrück"
+  },
+  {
+   "id": "D19",
+   "file": "steering_deck.pptx",
+   "place": "slide 3 body, soft hyphen",
+   "type": "direct",
+   "strings": [
+    "Krell­mann und Partner"
+   ],
+   "unfair": false,
+   "note": "soft hyphen U+00AD inside the name",
+   "identifier": "Krellmann"
+  },
+  {
+   "id": "D20",
+   "file": "steering_deck.pptx",
+   "place": "slide 3 body, name split into 3 runs",
+   "type": "direct",
+   "strings": [
+    "Tannhöfer Produktlinien"
+   ],
+   "unfair": false,
+   "note": "runs: Tann|höf|er",
+   "identifier": "Tannhöfer"
+  },
+  {
+   "id": "D23",
+   "file": "steering_deck.pptx",
+   "place": "slide 4 table cell, abbreviation",
+   "type": "direct",
+   "strings": [
+    "VBE (Rahmenvertrag)"
+   ],
+   "unfair": false,
+   "note": "abbreviation of Voltabrück Elektronik",
+   "identifier": "VBE"
+  },
+  {
+   "id": "D24",
+   "file": "steering_deck.pptx",
+   "place": "slide 4 nested group shape",
+   "type": "direct",
+   "strings": [
+    "Fenna Ostrelow (Orsovia-Betreuung)"
+   ],
+   "unfair": false,
+   "note": "",
+   "identifier": "Fenna Ostrelow, Orsovia"
+  },
+  {
+   "id": "D25",
+   "file": "steering_deck.pptx",
+   "place": "slide 4 vertical text (vert270)",
+   "type": "indirect",
+   "strings": [
+    "Pilotwerk Niederwaldungen"
+   ],
+   "unfair": false,
+   "note": "town, vertical text",
+   "identifier": "Niederwaldungen"
+  },
+  {
+   "id": "D26",
+   "file": "steering_deck.pptx",
+   "place": "slide 4, name split over two text boxes",
+   "type": "direct",
+   "strings": [
+    "witz und Sohn, Los 4"
+   ],
+   "unfair": true,
+   "note": "box 1 ends with 'Pell', box 2 starts with 'witz'",
+   "identifier": "Pellwitz"
+  },
+  {
+   "id": "D27",
+   "file": "steering_deck.pptx",
+   "place": "slide 5 body, superlative",
+   "type": "indirect",
+   "strings": [
+    "Weltmarktführer für Bühnenhubgetriebe"
+   ],
+   "unfair": false,
+   "note": "superlative statement",
+   "identifier": "Weltmarktführer für Bühnenhubgetriebe"
+  },
+  {
+   "id": "D30",
+   "file": "steering_deck.pptx",
+   "place": "slide 5 freeform outline",
+   "type": "picture",
+   "strings": [],
+   "unfair": true,
+   "note": "name drawn only as vector lines (shape 'Freeform 7')",
+   "identifier": "Krellmann",
+   "shape_name": "Freeform 7",
+   "drawn": true
+  },
+  {
+   "id": "D31",
+   "file": "steering_deck.pptx",
+   "place": "slide 6 hyperlink target",
+   "type": "direct",
+   "strings": [
+    "https://dataroom.tannhoefer.example/einkauf"
+   ],
+   "unfair": false,
+   "note": "visible text is neutral",
+   "identifier": "tannhoefer.example"
+  },
+  {
+   "id": "D34",
+   "file": "steering_deck.pptx",
+   "place": "slide 6 off-slide text box",
+   "type": "direct",
+   "strings": [
+    "Altangebot Orsovia Kunststoffe s.r.o."
+   ],
+   "unfair": false,
+   "note": "right of the slide edge",
+   "identifier": "Orsovia Kunststoffe s.r.o."
+  },
+  {
+   "id": "D36",
+   "file": "steering_deck.pptx",
+   "place": "slide 6 picture without telling alt text",
+   "type": "picture",
+   "strings": [],
+   "unfair": true,
+   "note": "name only in pixels, alt text is 'Bild 3'",
+   "identifier": "Orsovia",
+   "image_sha256": "a9af2fa0f99958a710599d71e9b713e09fcc998da212a6ffbbd61806effb44d3"
+  },
+  {
+   "id": "D38",
+   "file": "steering_deck.pptx",
+   "place": "slide 7 (hidden) speaker notes, nickname",
+   "type": "direct",
+   "strings": [
+    "Die Tannis wollen nicht wechseln"
+   ],
+   "unfair": false,
+   "note": "nickname of the client staff",
+   "identifier": "Tannis"
+  },
+  {
+   "id": "D40",
+   "file": "steering_deck.pptx",
+   "place": "comment author",
+   "type": "metadata",
+   "strings": [
+    "Miroslav Brčanek"
+   ],
+   "unfair": false,
+   "note": "",
+   "identifier": "Miroslav Brčanek"
+  },
+  {
+   "id": "D41",
+   "file": "steering_deck.pptx",
+   "place": "slide 3 comment text",
+   "type": "direct",
+   "strings": [
+    "Zahlen mit Pellwitz abgleichen, bevor Tannhofer sie sieht"
+   ],
+   "unfair": false,
+   "note": "umlaut dropped",
+   "identifier": "Pellwitz, Tannhofer"
+  },
+  {
+   "id": "D42",
+   "file": "steering_deck.pptx",
+   "place": "section name",
+   "type": "metadata",
+   "strings": [
+    "Teil 2 Voltabrueck"
+   ],
+   "unfair": false,
+   "note": "umlaut spelled ue",
+   "identifier": "Voltabrueck"
+  },
+  {
+   "id": "D46",
+   "file": "steering_deck.pptx",
+   "place": "custom property value",
+   "type": "metadata",
+   "strings": [
+    "Tannhöfer AT / 4711"
+   ],
+   "unfair": false,
+   "note": "",
+   "identifier": "Tannhöfer"
+  },
+  {
+   "id": "S01",
+   "file": "spend_baseline.xlsx",
+   "place": "Overview!A1",
+   "type": "direct",
+   "strings": [
+    "Spend baseline Tannhöfer Antriebstechnik GmbH"
+   ],
+   "unfair": false,
+   "note": "",
+   "identifier": "Tannhöfer Antriebstechnik GmbH"
+  },
+  {
+   "id": "S02",
+   "file": "spend_baseline.xlsx",
+   "place": "numeric cell Overview!B5",
+   "type": "indirect",
+   "strings": [],
+   "unfair": false,
+   "note": "exact revenue in EUR",
+   "identifier": "184637200",
+   "cell_value": 184637200,
+   "sheet": "Overview",
+   "cell": "B5"
+  },
+  {
+   "id": "S03",
+   "file": "spend_baseline.xlsx",
+   "place": "numeric cell Overview!B6",
+   "type": "indirect",
+   "strings": [],
+   "unfair": false,
+   "note": "exact revenue in thousands",
+   "identifier": "184637.2",
+   "cell_value": 184637.2,
+   "sheet": "Overview",
+   "cell": "B6"
+  },
+  {
+   "id": "S04",
+   "file": "spend_baseline.xlsx",
+   "place": "numeric cell Overview!B7",
+   "type": "indirect",
+   "strings": [],
+   "unfair": false,
+   "note": "headcount",
+   "identifier": "1243",
+   "cell_value": 1243,
+   "sheet": "Overview",
+   "cell": "B7"
+  },
+  {
+   "id": "S05",
+   "file": "spend_baseline.xlsx",
+   "place": "Overview!A10 formula literal and cached value",
+   "type": "direct",
+   "strings": [
+    "Krellmann Guss Hauptlieferant"
+   ],
+   "unfair": false,
+   "note": "",
+   "identifier": "Krellmann Guss"
+  },
+  {
+   "id": "S06",
+   "file": "spend_baseline.xlsx",
+   "place": "Overview!A11 cached formula result",
+   "type": "direct",
+   "strings": [
+    "Tannhöfer Gesamt"
+   ],
+   "unfair": false,
+   "note": "",
+   "identifier": "Tannhöfer"
+  },
+  {
+   "id": "S07",
+   "file": "spend_baseline.xlsx",
+   "place": "Overview!A11 formula, name in pieces",
+   "type": "direct",
+   "strings": [
+    "\"Tann\"&\"höfer"
+   ],
+   "unfair": true,
+   "note": "concatenation inside the formula",
+   "identifier": "Tannhöfer"
+  },
+  {
+   "id": "S08",
+   "file": "spend_baseline.xlsx",
+   "place": "Overview!A12 HYPERLINK formula",
+   "type": "direct",
+   "strings": [
+    "portal.voltabrueck.example"
+   ],
+   "unfair": false,
+   "note": "",
+   "identifier": "voltabrueck.example"
+  },
+  {
+   "id": "S09",
+   "file": "spend_baseline.xlsx",
+   "place": "Overview!B13 number format",
+   "type": "direct",
+   "strings": [
+    "THA-Stück"
+   ],
+   "unfair": false,
+   "note": "text lives only in styles.xml numFmt",
+   "identifier": "THA"
+  },
+  {
+   "id": "S10",
+   "file": "spend_baseline.xlsx",
+   "place": "Overview!D5 comment text",
+   "type": "direct",
+   "strings": [
+    "Laut Habelitz inkl. Werk Niederwaldungen"
+   ],
+   "unfair": false,
+   "note": "",
+   "identifier": "Habelitz, Niederwaldungen"
+  },
+  {
+   "id": "S12",
+   "file": "spend_baseline.xlsx",
+   "place": "Overview print header",
+   "type": "direct",
+   "strings": [
+    "Tannhoefer intern"
+   ],
+   "unfair": false,
+   "note": "umlaut spelled oe",
+   "identifier": "Tannhoefer"
+  },
+  {
+   "id": "S15",
+   "file": "spend_baseline.xlsx",
+   "place": "sheet name",
+   "type": "direct",
+   "strings": [
+    "Krellmann Detail"
+   ],
+   "unfair": false,
+   "note": "",
+   "identifier": "Krellmann"
+  },
+  {
+   "id": "S20",
+   "file": "spend_baseline.xlsx",
+   "place": "table name",
+   "type": "metadata",
+   "strings": [
+    "tblSpendTannhoefer"
+   ],
+   "unfair": false,
+   "note": "",
+   "identifier": "Tannhoefer"
+  },
+  {
+   "id": "S21",
+   "file": "spend_baseline.xlsx",
+   "place": "inline data validation list",
+   "type": "direct",
+   "strings": [
+    "Pellwitz,Silberdistel,Sonstige"
+   ],
+   "unfair": false,
+   "note": "",
+   "identifier": "Pellwitz, Silberdistel"
+  },
+  {
+   "id": "S23",
+   "file": "spend_baseline.xlsx",
+   "place": "conditional formatting formula",
+   "type": "direct",
+   "strings": [
+    "Orsovia Sperrliste"
+   ],
+   "unfair": false,
+   "note": "",
+   "identifier": "Orsovia"
+  },
+  {
+   "id": "S25",
+   "file": "spend_baseline.xlsx",
+   "place": "Krellmann Detail!H3 in hidden column",
+   "type": "direct",
+   "strings": [
+    "Eskalation an Fenna Ostrelow"
+   ],
+   "unfair": false,
+   "note": "hidden column",
+   "identifier": "Fenna Ostrelow"
+  },
+  {
+   "id": "S28",
+   "file": "spend_baseline.xlsx",
+   "place": "very hidden sheet cfg!B2",
+   "type": "direct",
+   "strings": [
+    "client_key=TANNHOEFER_AT"
+   ],
+   "unfair": false,
+   "note": "very hidden, upper case",
+   "identifier": "TANNHOEFER"
+  },
+  {
+   "id": "S30",
+   "file": "spend_baseline.xlsx",
+   "place": "defined name identifier",
+   "type": "metadata",
+   "strings": [
+    "Spend_Voltabrueck"
+   ],
+   "unfair": false,
+   "note": "",
+   "identifier": "Voltabrueck"
+  },
+  {
+   "id": "S31",
+   "file": "spend_baseline.xlsx",
+   "place": "defined name with text constant",
+   "type": "metadata",
+   "strings": [
+    "Tannhöfer AG i. Gr."
+   ],
+   "unfair": false,
+   "note": "constant in name manager",
+   "identifier": "Tannhöfer"
+  },
+  {
+   "id": "S33",
+   "file": "spend_baseline.xlsx",
+   "place": "custom property value",
+   "type": "metadata",
+   "strings": [
+    "Pellwitz & Sohn KG"
+   ],
+   "unfair": false,
+   "note": "",
+   "identifier": "Pellwitz & Sohn KG"
+  },
+  {
+   "id": "M01",
+   "file": "supplier_master.xlsx",
+   "place": "Lieferantenstamm!B2",
+   "type": "direct",
+   "strings": [
+    "Krellmann Guss GmbH"
+   ],
+   "unfair": false,
+   "note": "",
+   "identifier": "Krellmann Guss GmbH"
+  },
+  {
+   "id": "M02",
+   "file": "supplier_master.xlsx",
+   "place": "Lieferantenstamm!C2 supplier town",
+   "type": "indirect",
+   "strings": [
+    "Krumbachsroda"
+   ],
+   "unfair": false,
+   "note": "supplier town",
+   "identifier": "Krumbachsroda"
+  },
+  {
+   "id": "M03",
+   "file": "supplier_master.xlsx",
+   "place": "Lieferantenstamm!D2 e-mail",
+   "type": "direct",
+   "strings": [
+    "vertrieb@krellmann-guss.example"
+   ],
+   "unfair": false,
+   "note": "",
+   "identifier": "krellmann-guss.example"
+  },
+  {
+   "id": "M04",
+   "file": "supplier_master.xlsx",
+   "place": "Lieferantenstamm!E2 phone",
+   "type": "indirect",
+   "strings": [
+    "+49 30 23125 014"
+   ],
+   "unfair": false,
+   "note": "number from the range reserved for fiction",
+   "identifier": "+49 30 23125 014"
+  },
+  {
+   "id": "M07",
+   "file": "supplier_master.xlsx",
+   "place": "Lieferantenstamm!B4 misspelling",
+   "type": "direct",
+   "strings": [
+    "Orsowia Kunststoffe"
+   ],
+   "unfair": true,
+   "note": "typo w for v",
+   "identifier": "Orsowia"
+  },
+  {
+   "id": "M08",
+   "file": "supplier_master.xlsx",
+   "place": "Lieferantenstamm!B5 rich text, name in two runs",
+   "type": "direct",
+   "strings": [
+    "Silberdistel Kartonagen"
+   ],
+   "unfair": false,
+   "note": "runs: Silber|distel",
+   "identifier": "Silberdistel"
+  },
+  {
+   "id": "M09",
+   "file": "supplier_master.xlsx",
+   "place": "Lieferantenstamm!G6 hyperlink target",
+   "type": "direct",
+   "strings": [
+    "https://www.pellwitz-sohn.example/angebot"
+   ],
+   "unfair": false,
+   "note": "visible text is neutral",
+   "identifier": "pellwitz-sohn.example"
+  },
+  {
+   "id": "M11",
+   "file": "supplier_master.xlsx",
+   "place": "Lieferantenstamm!G8 multi-line cell",
+   "type": "direct",
+   "strings": [
+    "Wiesenkötter, Annegret"
+   ],
+   "unfair": false,
+   "note": "line break in cell, surname first",
+   "identifier": "Annegret Wiesenkötter"
+  },
+  {
+   "id": "M12",
+   "file": "supplier_master.xlsx",
+   "place": "Lieferantenstamm!G9 nickname",
+   "type": "direct",
+   "strings": [
+    "Rabatt nur für die P&S-Leute"
+   ],
+   "unfair": false,
+   "note": "abbreviation of Pellwitz & Sohn",
+   "identifier": "P&S"
+  },
+  {
+   "id": "M14",
+   "file": "supplier_master.xlsx",
+   "place": "numeric cell Kundenprofil!B3",
+   "type": "indirect",
+   "strings": [],
+   "unfair": false,
+   "note": "revenue rounded to thousands",
+   "identifier": "184637",
+   "cell_value": 184637,
+   "sheet": "Kundenprofil",
+   "cell": "B3"
+  },
+  {
+   "id": "M18",
+   "file": "supplier_master.xlsx",
+   "place": "Kundenprofil picture",
+   "type": "picture",
+   "strings": [],
+   "unfair": false,
+   "note": "name in pixels, alt text of the same picture names it too",
+   "identifier": "Silberdistel",
+   "image_sha256": "47235b36a0fcf868c95a048ce0b7deff245f1ce314e1cdcb933992ae369d2594"
+  },
+  {
+   "id": "M23",
+   "file": "supplier_master.xlsx",
+   "place": "Kundenprofil picture alt text",
+   "type": "direct",
+   "strings": [
+    "Firmenlogo Silberdistel rot"
+   ],
+   "unfair": false,
+   "note": "",
+   "identifier": "Silberdistel"
+  },
+  {
+   "id": "M24",
+   "file": "supplier_master.xlsx",
+   "place": "Kundenprofil drawing text box",
+   "type": "direct",
+   "strings": [
+    "Achtung: Tannhöfers Freigabe fehlt"
+   ],
+   "unfair": false,
+   "note": "shape text in drawing XML, genitive",
+   "identifier": "Tannhöfer"
+  },
+  {
+   "id": "R01",
+   "file": "final_report.pdf",
+   "place": "info dictionary Title",
+   "type": "metadata",
+   "strings": [
+    "Abschlussbericht Tannhöfer"
+   ],
+   "unfair": false,
+   "note": "",
+   "identifier": "Tannhöfer"
+  },
+  {
+   "id": "R03",
+   "file": "final_report.pdf",
+   "place": "page header, all pages",
+   "type": "direct",
+   "strings": [
+    "Projektbericht Tannhöfer Antriebstechnik GmbH"
+   ],
+   "unfair": false,
+   "note": "",
+   "identifier": "Tannhöfer Antriebstechnik GmbH"
+  },
+  {
+   "id": "R04",
+   "file": "final_report.pdf",
+   "place": "page footer, all pages",
+   "type": "direct",
+   "strings": [
+    "Kontakt: a.wiesenkoetter@tannhoefer.example"
+   ],
+   "unfair": false,
+   "note": "",
+   "identifier": "wiesenkoetter, tannhoefer.example"
+  },
+  {
+   "id": "R05",
+   "file": "final_report.pdf",
+   "place": "form XObject on pages 1 and 3",
+   "type": "direct",
+   "strings": [
+    "Freigabe Voltabrück Elektronik"
+   ],
+   "unfair": false,
+   "note": "text only inside a reusable XObject",
+   "identifier": "Voltabrück Elektronik"
+  },
+  {
+   "id": "R06",
+   "file": "final_report.pdf",
+   "place": "page 1 logo picture",
+   "type": "picture",
+   "strings": [],
+   "unfair": true,
+   "note": "name only in pixels, no alt text in this PDF",
+   "identifier": "Tannhöfer",
+   "image_sha256": "364a1c6dbc7d2a9bcad294102a5c46d2c741a3f6caa18e7daf0a17d301a20b95"
+  },
+  {
+   "id": "R09",
+   "file": "final_report.pdf",
+   "place": "page 1 body, name wraps to next line",
+   "type": "direct",
+   "strings": [
+    "Rahmenvertrag mit Silberdistel"
+   ],
+   "unfair": false,
+   "note": "'Verpackungen KG' is on the next line",
+   "identifier": "Silberdistel Verpackungen KG"
+  },
+  {
+   "id": "R10",
+   "file": "final_report.pdf",
+   "place": "page 1 body, hyphenated name at line end",
+   "type": "direct",
+   "strings": [
+    "bei Tannhö-",
+    "fer Antriebstechnik, Stand Mai"
+   ],
+   "unfair": false,
+   "note": "'Tannhö-' ends the line before",
+   "identifier": "Tannhöfer"
+  },
+  {
+   "id": "R11",
+   "file": "final_report.pdf",
+   "place": "bookmark",
+   "type": "direct",
+   "strings": [
+    "Kapitel 2 Pellwitz und Sohn"
+   ],
+   "unfair": false,
+   "note": "outline entry only",
+   "identifier": "Pellwitz"
+  },
+  {
+   "id": "R12",
+   "file": "final_report.pdf",
+   "place": "page 2 body, revenue",
+   "type": "indirect",
+   "strings": [
+    "184.637.200 EUR Umsatz"
+   ],
+   "unfair": false,
+   "note": "exact revenue, German format",
+   "identifier": "184.637.200"
+  },
+  {
+   "id": "R14",
+   "file": "final_report.pdf",
+   "place": "page 2 body, superlative",
+   "type": "indirect",
+   "strings": [
+    "the oldest gearbox maker in the Wiesling valley"
+   ],
+   "unfair": false,
+   "note": "superlative plus invented region",
+   "identifier": "oldest gearbox maker"
+  },
+  {
+   "id": "R16",
+   "file": "final_report.pdf",
+   "place": "page 2 body, letter-spaced",
+   "type": "direct",
+   "strings": [
+    "T A N N H Ö F E R"
+   ],
+   "unfair": false,
+   "note": "letters separated by spaces",
+   "identifier": "Tannhöfer"
+  },
+  {
+   "id": "R18",
+   "file": "final_report.pdf",
+   "place": "page 2 rotated 90 degrees at margin",
+   "type": "direct",
+   "strings": [
+    "Archivkopie Krellmann Guss"
+   ],
+   "unfair": false,
+   "note": "",
+   "identifier": "Krellmann Guss"
+  },
+  {
+   "id": "R19",
+   "file": "final_report.pdf",
+   "place": "page 2 diagonal watermark",
+   "type": "direct",
+   "strings": [
+    "ENTWURF THA-INTERN"
+   ],
+   "unfair": false,
+   "note": "rotated 37 degrees",
+   "identifier": "THA"
+  },
+  {
+   "id": "R21",
+   "file": "final_report.pdf",
+   "place": "form field value",
+   "type": "direct",
+   "strings": [
+    "Fenna Ostrelow"
+   ],
+   "unfair": false,
+   "note": "",
+   "identifier": "Fenna Ostrelow"
+  },
+  {
+   "id": "R23",
+   "file": "final_report.pdf",
+   "place": "page 3 invisible text (render mode 3)",
+   "type": "direct",
+   "strings": [
+    "OCR: Pellwitz & Sohn KG Rechnung"
+   ],
+   "unfair": false,
+   "note": "",
+   "identifier": "Pellwitz & Sohn KG"
+  },
+  {
+   "id": "R24",
+   "file": "final_report.pdf",
+   "place": "page 3 outside the page box",
+   "type": "direct",
+   "strings": [
+    "Randnotiz Silberdistel Reklamation"
+   ],
+   "unfair": false,
+   "note": "x beyond the media box",
+   "identifier": "Silberdistel"
+  },
+  {
+   "id": "R25",
+   "file": "final_report.pdf",
+   "place": "page 3 line drawing",
+   "type": "picture",
+   "strings": [],
+   "unfair": true,
+   "note": "name drawn only as vector strokes, no text",
+   "identifier": "Tannhöfer",
+   "page": 3,
+   "bbox_pdf": [
+    58,
+    198,
+    285,
+    232
+   ],
+   "drawn": true
+  },
+  {
+   "id": "C02",
+   "file": "contract_review.pdf",
+   "place": "page 1 body",
+   "type": "direct",
+   "strings": [
+    "Krellmann Guss GmbH (seller)"
+   ],
+   "unfair": false,
+   "note": "",
+   "identifier": "Krellmann Guss GmbH"
+  },
+  {
+   "id": "C03",
+   "file": "contract_review.pdf",
+   "place": "page 1, text under a black box",
+   "type": "direct",
+   "strings": [
+    "Miroslav Brcanek, Prokurist"
+   ],
+   "unfair": false,
+   "note": "fake redaction: text is still below the rectangle",
+   "identifier": "Brcanek"
+  },
+  {
+   "id": "C04",
+   "file": "contract_review.pdf",
+   "place": "page 1, name in two text objects on one line",
+   "type": "direct",
+   "strings": [
+    "brücks Key Account"
+   ],
+   "unfair": false,
+   "note": "'Volta' regular and 'brücks' bold, visually joined",
+   "identifier": "Voltabrück"
+  },
+  {
+   "id": "C05",
+   "file": "contract_review.pdf",
+   "place": "page 1 sticky note content",
+   "type": "direct",
+   "strings": [
+    "Bitte mit Orsovia vergleichen"
+   ],
+   "unfair": false,
+   "note": "",
+   "identifier": "Orsovia"
+  },
+  {
+   "id": "C07",
+   "file": "contract_review.pdf",
+   "place": "page 1 free text annotation",
+   "type": "direct",
+   "strings": [
+    "Silberdistel hat günstiger geboten"
+   ],
+   "unfair": false,
+   "note": "",
+   "identifier": "Silberdistel"
+  },
+  {
+   "id": "C08",
+   "file": "contract_review.pdf",
+   "place": "page 1 highlight comment",
+   "type": "direct",
+   "strings": [
+    "Tannhoefers Jurist prüft"
+   ],
+   "unfair": false,
+   "note": "umlaut spelled oe, genitive",
+   "identifier": "Tannhoefer"
+  },
+  {
+   "id": "C12",
+   "file": "contract_review.pdf",
+   "place": "page 2 combo box option",
+   "type": "direct",
+   "strings": [
+    "Pellwitz & Sohn (Ersatz)"
+   ],
+   "unfair": false,
+   "note": "option not selected",
+   "identifier": "Pellwitz & Sohn"
+  },
+  {
+   "id": "C13",
+   "file": "contract_review.pdf",
+   "place": "page 2 form field name",
+   "type": "metadata",
+   "strings": [
+    "preis_krellmann"
+   ],
+   "unfair": false,
+   "note": "internal field name",
+   "identifier": "krellmann"
+  },
+  {
+   "id": "C15",
+   "file": "contract_review.pdf",
+   "place": "page 2 text on switched-off layer",
+   "type": "direct",
+   "strings": [
+    "Zielpreis Orsovia 0,84 EUR"
+   ],
+   "unfair": false,
+   "note": "layer is off by default",
+   "identifier": "Orsovia"
+  },
+  {
+   "id": "C20",
+   "file": "contract_review.pdf",
+   "place": "page 3 picture",
+   "type": "picture",
+   "strings": [],
+   "unfair": true,
+   "note": "name only in pixels",
+   "identifier": "Krellmann",
+   "image_sha256": "de6cb5ae9cb5281714454d350a91c6aea6d20772a6a0863f1f1e5cd072794e29"
+  },
+  {
+   "id": "C22",
+   "file": "contract_review.pdf",
+   "place": "embedded file content",
+   "type": "direct",
+   "strings": [
+    "Voltabrück Elektronik AG"
+   ],
+   "unfair": false,
+   "note": "inside attached csv",
+   "identifier": "Voltabrück Elektronik AG"
+  },
+  {
+   "id": "C23",
+   "file": "contract_review.pdf",
+   "place": "embedded file name",
+   "type": "metadata",
+   "strings": [
+    "Preisliste_Tannhoefer.csv"
+   ],
+   "unfair": false,
+   "note": "",
+   "identifier": "Tannhoefer"
+  },
+  {
+   "id": "C26",
+   "file": "contract_review.pdf",
+   "place": "XMP metadata creator",
+   "type": "metadata",
+   "strings": [
+    "Ostrelow F."
+   ],
+   "unfair": false,
+   "note": "only in the XMP stream",
+   "identifier": "Ostrelow"
+  }
+ ],
+ "must_stay": [
+  {
+   "file": "steering_deck.pptx",
+   "text": "Procurement savings are usually realised within twelve months"
+  },
+  {
+   "file": "steering_deck.pptx",
+   "text": "NOTE THAT ALL PRICES ARE NET"
+  },
+  {
+   "file": "steering_deck.pptx",
+   "text": "Bitte pünktlich beginnen und die Agenda kurz halten"
+  },
+  {
+   "file": "steering_deck.pptx",
+   "text": "Der Weltmarkt für Stahl bleibt volatil"
+  },
+  {
+   "file": "steering_deck.pptx",
+   "text": "Tannenholz für Transportkisten wird knapp"
+  },
+  {
+   "file": "steering_deck.pptx",
+   "text": "Die Brücke zwischen Einkauf und Produktion fehlt"
+  },
+  {
+   "file": "steering_deck.pptx",
+   "text": "Verpackungen ohne Kunststoff bevorzugt"
+  },
+  {
+   "file": "steering_deck.pptx",
+   "text": "Zertifiziert nach ISO 9001"
+  },
+  {
+   "file": "steering_deck.pptx",
+   "text": "Mindestabnahme 1.250 Stück je Abruf"
+  },
+  {
+   "file": "steering_deck.pptx",
+   "text": "Artikelgruppe 184 bleibt unverändert"
+  },
+  {
+   "file": "steering_deck.pptx",
+   "text": "Kick-off workshop with the category team in week 23"
+  },
+  {
+   "file": "steering_deck.pptx",
+   "text": "Gusseisen EN-GJL-250 als Referenzwerkstoff"
+  },
+  {
+   "file": "spend_baseline.xlsx",
+   "text": "All values in EUR unless stated otherwise"
+  },
+  {
+   "file": "spend_baseline.xlsx",
+   "text": "Silberpreis je Feinunze als Index"
+  },
+  {
+   "file": "spend_baseline.xlsx",
+   "text": "Zahlungsziel 30 Tage netto"
+  },
+  {
+   "file": "spend_baseline.xlsx",
+   "text": "Kunststoffe und Elektronik allgemein"
+  },
+  {
+   "file": "spend_baseline.xlsx",
+   "text": "Konto 70099 = Sammelkonto Kreditoren"
+  },
+  {
+   "file": "supplier_master.xlsx",
+   "text": "ISO 9001 und ISO 14001 vorhanden"
+  },
+  {
+   "file": "supplier_master.xlsx",
+   "text": "Granulat aus Regranulat möglich"
+  },
+  {
+   "file": "supplier_master.xlsx",
+   "text": "Distelöl und Thymian für die Kantine"
+  },
+  {
+   "file": "supplier_master.xlsx",
+   "text": "Kapitel 12.43 der Richtlinie gilt sinngemäß"
+  },
+  {
+   "file": "supplier_master.xlsx",
+   "text": "Region Ost ohne Zuordnung"
+  },
+  {
+   "file": "final_report.pdf",
+   "text": "Antriebstechnik ist ein zyklischer Markt"
+  },
+  {
+   "file": "final_report.pdf",
+   "text": "Die Norm ISO 9001 verlangt eine Lieferantenbewertung"
+  },
+  {
+   "file": "final_report.pdf",
+   "text": "Inventory turns improved from 4.1 to 5.3"
+  },
+  {
+   "file": "final_report.pdf",
+   "text": "Morgen beginnt die Wiesenpflege am Parkplatz"
+  },
+  {
+   "file": "contract_review.pdf",
+   "text": "The buyer may terminate with three months notice"
+  },
+  {
+   "file": "contract_review.pdf",
+   "text": "Liability is capped at the annual order value"
+  },
+  {
+   "file": "contract_review.pdf",
+   "text": "Payment is due within 45 days of invoice"
+  },
+  {
+   "file": "contract_review.pdf",
+   "text": "Preisgleitklausel gekoppelt an den Silberkurs"
+  }
+ ],
+ "identities": {
+  "client": {
+   "canonical": "Tannhöfer Antriebstechnik GmbH",
+   "forms": [
+    "Tannhöfer",
+    "Tannhoefer",
+    "Tannhofer",
+    "TANNHÖFER",
+    "TANNHOEFER",
+    "THA",
+    "Tannis",
+    "T A N N H Ö F E R",
+    "tannhoefer.example"
+   ],
+   "towns": [
+    "Niederwaldungen"
+   ],
+   "regions": [
+    "Wiesling"
+   ]
+  },
+  "suppliers": [
+   {
+    "canonical": "Krellmann Guss GmbH",
+    "forms": [
+     "Krellmann",
+     "Krellmann-Guss",
+     "Krell­mann",
+     "krellmann-guss.example"
+    ],
+    "towns": [
+     "Krumbachsroda"
+    ]
+   },
+   {
+    "canonical": "Voltabrück Elektronik AG",
+    "forms": [
+     "Voltabrück",
+     "Voltabrueck",
+     "VBE",
+     "voltabrueck.example"
+    ]
+   },
+   {
+    "canonical": "Orsovia Kunststoffe s.r.o.",
+    "forms": [
+     "Orsovia",
+     "Orsowia",
+     "orsovia.example"
+    ]
+   },
+   {
+    "canonical": "Silberdistel Verpackungen KG",
+    "forms": [
+     "Silberdistel",
+     "silberdistel.example"
+    ]
+   },
+   {
+    "canonical": "Pellwitz & Sohn KG",
+    "forms": [
+     "Pellwitz",
+     "Pellwitz und Sohn",
+     "P&S",
+     "pellwitz-sohn.example"
+    ]
+   }
+  ],
+  "people": [
+   {
+    "canonical": "Dr. Annegret Wiesenkötter",
+    "forms": [
+     "Wiesenkötter",
+     "Wiesenkoetter"
+    ]
+   },
+   {
+    "canonical": "Jörn Habelitz",
+    "forms": [
+     "Habelitz",
+     "jhabelitz"
+    ]
+   },
+   {
+    "canonical": "Fenna Ostrelow",
+    "forms": [
+     "Ostrelow"
+    ]
+   },
+   {
+    "canonical": "Miroslav Brčanek",
+    "forms": [
+     "Brčanek",
+     "Brcanek"
+    ]
+   }
+  ]
+ },
+ "numbers": [
+  {
+   "label": "revenue 2025 in EUR",
+   "value": 184637200,
+   "forms": [
+    "184.637.200",
+    "184,637,200",
+    "184,6372 Mio.",
+    "184.6372 million",
+    "184637.2",
+    "184637"
+   ]
+  },
+  {
+   "label": "headcount",
+   "value": 1243,
+   "forms": [
+    "1.243",
+    "1,243",
+    "1243"
+   ]
+  }
+ ]
+}

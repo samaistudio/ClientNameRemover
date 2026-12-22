@@ -1,0 +1,221 @@
+{
+ "names": [
+  {
+   "placeholder": "Client A",
+   "kind": "client",
+   "forms": [
+    "Tannhöfer Antriebstechnik GmbH",
+    "Tannhöfer Antriebstechnik",
+    "Tannhöfer AG i. Gr.",
+    "Tannhöfer AG",
+    "Tannhöfer AT",
+    "Tannhöfersche",
+    "Tannhöfer",
+    "Tannhofer",
+    "Tannis",
+    "THA"
+   ]
+  },
+  {
+   "placeholder": "Supplier 1",
+   "kind": "supplier",
+   "forms": [
+    "Krellmann Guss GmbH",
+    "Krellmann Guss",
+    "Krellmann (Guss)",
+    "Krellmann"
+   ]
+  },
+  {
+   "placeholder": "Supplier 2",
+   "kind": "supplier",
+   "forms": [
+    "Pellwitz & Sohn KG",
+    "Pellwitz & Sohn",
+    "Pellwitz"
+   ]
+  },
+  {
+   "placeholder": "Supplier 3",
+   "kind": "supplier",
+   "forms": [
+    "Silberdistel Verpackungen KG",
+    "Silberdistel Verpackungen",
+    "Silberdistel Kartonagen",
+    "Silberdistel"
+   ]
+  },
+  {
+   "placeholder": "Supplier 4",
+   "kind": "supplier",
+   "forms": [
+    "Orsovia Kunststoffe s.r.o.",
+    "Orsovia Kunststoffe",
+    "Orsowia Kunststoffe",
+    "Orsovia plast",
+    "Orsovia",
+    "Orsowia"
+   ]
+  },
+  {
+   "placeholder": "Supplier 5",
+   "kind": "supplier",
+   "forms": [
+    "Voltabrück Elektronik",
+    "Voltabrück",
+    "VBE"
+   ]
+  },
+  {
+   "placeholder": "Person 1",
+   "kind": "person",
+   "forms": [
+    "Annegret Wiesenkötter",
+    "Wiesenkötter, Annegret",
+    "A. Wiesenkötter",
+    "Wiesenkötter",
+    "Annegret"
+   ]
+  },
+  {
+   "placeholder": "Person 2",
+   "kind": "person",
+   "forms": [
+    "Jörn Habelitz",
+    "Habelitz",
+    "Jörn"
+   ]
+  },
+  {
+   "placeholder": "Person 3",
+   "kind": "person",
+   "forms": [
+    "Fenna Ostrelow",
+    "Ostrelow",
+    "Fenna"
+   ]
+  },
+  {
+   "placeholder": "Person 4",
+   "kind": "person",
+   "forms": [
+    "Miroslav Brčanek",
+    "Miroslav Brcanek",
+    "Brčanek",
+    "Brcanek",
+    "Miroslav"
+   ]
+  }
+ ],
+ "hints": [
+  {
+   "find": "The company is the oldest gearbox maker in the Wiesling valley",
+   "replace": "The company is a long-established manufacturer"
+  },
+  {
+   "find": "Wiesling valley",
+   "replace": "region"
+  },
+  {
+   "find": "Wiesling",
+   "replace": "region"
+  },
+  {
+   "find": "Weltmarktführer für Bühnenhubgetriebe",
+   "replace": "ein führender Hersteller in einer Nische"
+  },
+  {
+   "find": "Bühnenhubgetriebe",
+   "replace": "Spezialgetriebe"
+  },
+  {
+   "find": "Maker of stage lift gearboxes",
+   "replace": "Maker of special machinery components"
+  },
+  {
+   "find": "stage lift gearboxes",
+   "replace": "machinery components"
+  },
+  {
+   "find": "Supplier of revolving stage drives",
+   "replace": "Supplier of machinery components"
+  },
+  {
+   "find": "revolving stage drives",
+   "replace": "machinery components"
+  },
+  {
+   "find": "Werk Niederwaldungen",
+   "replace": "Werk 1"
+  },
+  {
+   "find": "Pilotwerk Niederwaldungen",
+   "replace": "Pilotwerk"
+  },
+  {
+   "find": "Niederwaldungen",
+   "replace": "Werk 1"
+  },
+  {
+   "find": "Krumbachsroda",
+   "replace": "Ort 1"
+  },
+  {
+   "find": "Das Stammwerk in der Kleinstadt",
+   "replace": "Das Werk"
+  },
+  {
+   "find": "seit 1931",
+   "replace": "seit vielen Jahren"
+  },
+  {
+   "find": "Reserve: Pell",
+   "replace": "Reserve: Supplier 2"
+  },
+  {
+   "find": "witz und Sohn, Los 4",
+   "replace": "Los 4"
+  },
+  {
+   "find": "4711",
+   "replace": "0000"
+  },
+  {
+   "find": "die P&S-Leute",
+   "replace": "die Supplier 2-Leute"
+  }
+ ],
+ "numbers": [
+  {
+   "value": "184.6372",
+   "replace": "200"
+  },
+  {
+   "value": "184.637",
+   "replace": "200"
+  },
+  {
+   "value": "1243",
+   "replace": "1200"
+  }
+ ],
+ "keep_pictures": [],
+ "speaker_notes": "clean",
+ "remove_drawings": [
+  {
+   "file": "final_report.pdf",
+   "page": 3,
+   "box": [
+    59,
+    611,
+    279,
+    643
+   ]
+  },
+  {
+   "file": "steering_deck.pptx",
+   "slide": 5,
+   "shape": "Freeform 7"
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+-r skill/client-name-remover/requirements.txt
+python-pptx>=1
+openpyxl>=3.1
+pytest>=8

@@ -1,0 +1,21 @@
+{
+  "names": [
+    {"placeholder": "Client A", "kind": "client", "forms": ["Nordwall Küchen GmbH", "Nordwall Küchen", "Nordwall", "NWK"]},
+    {"placeholder": "Supplier 1", "kind": "supplier", "forms": ["Tarnholz AG", "Tarnholz", "Tarn-Holz"]},
+    {"placeholder": "Supplier 2", "kind": "supplier", "forms": ["Brevik Beslag AS", "Brevik Beslag", "Brevik"]},
+    {"placeholder": "Supplier 3", "kind": "supplier", "forms": ["Lumeno S.r.l.", "Lumeno"]},
+    {"placeholder": "Person 1", "kind": "person", "forms": ["Katrin Vossberg", "K. Vossberg", "Vossberg"]},
+    {"placeholder": "Person 2", "kind": "person", "forms": ["Jonas Petermann", "Petermann"]}
+  ],
+  "hints": [
+    {"find": "the only kitchen maker with its own sawmill in Hintersee", "replace": "a kitchen maker with its own wood supply"},
+    {"find": "Hintersee", "replace": "[town]"}
+  ],
+  "numbers": [
+    {"value": "387.4", "replace": "400"},
+    {"value": "1912", "replace": "2000"},
+    {"value": "48.37", "replace": "50"}
+  ],
+  "keep_pictures": [],
+  "speaker_notes": "clean"
+}
