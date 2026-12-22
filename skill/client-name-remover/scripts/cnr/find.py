@@ -13,10 +13,8 @@ CLIENT = re.compile(r"client|customer|kunde|mandant|auftraggeber|our project|ste
 PERSON = re.compile(r"\b(?:Mr|Ms|Mrs|Dr|Prof|Herrn?|Frau)\.? (?:Dr\. |Prof\. )?([A-ZÄÖÜ][\w\-]+(?: [A-ZÄÖÜ][\w\-]+)?)"
                     r"|\b([A-ZÄÖÜ][a-zäöüß\-]+ [A-ZÄÖÜ][a-zäöüß\-]+)(?=\s*(?:,|\()\s*(?:CEO|CFO|COO|CPO|CIO|Head|Director|VP|Leit|Gesch|Eink|Procurement|Plant))")
 LABELLED = re.compile(r"\b(?:contact|interview(?:ed)?(?: with)?|author|prepared by|owner|ansprechpartner(?:in)?|sponsor)\s*:?\s+([A-ZÄÖÜ][a-zäöüß\-]+ [A-ZÄÖÜ][a-zäöüß\-]+)", re.I)
-FIGURE = re.compile(r"(?:(?:EUR|USD|GBP|CHF|€|\$|£) ?\d[\d.,]*(?: ?(?:million|billion|mn|bn|m|k|Mio\.?|Mrd\.?|Tsd\.?))?"
+FIGURE = re.compile(r"(?:(?<![A-Z$])(?:EUR|USD|GBP|CHF|€|\$|£) ?\d[\d.,]*(?: ?(?:million|billion|mn|bn|m|k|Mio\.?|Mrd\.?|Tsd\.?))?"
                     r"|\d[\d.,]*\d ?(?:million|billion|mn|bn|Mio\.?|Mrd\.?|EUR|USD|€|employees|FTE|Mitarbeit\w*|sites|plants|stores|Standorte|Filialen|tonnes|pallets))")
-STAND_OUT = re.compile(r"[^.\n]*\b(?:largest|biggest|only|oldest|first|leading|number one|market leader|family[- ]owned|listed|"
-                       r"größte\w*|einzige\w*|älteste\w*|führend\w*|Marktführer\w*|familiengeführt\w*|founded|gegründet|since 1[89]\d\d|seit 1[89]\d\d)\b[^.\n]*", re.I)
 PLACE = re.compile(r"\b(?:headquarter(?:s|ed)?(?: in)?|based in|located in|plant in|plant|site in|factory in|warehouse in|Werk|Standort|Sitz in|near|bei)\s+([A-ZÄÖÜ][\w\-]+(?: [A-ZÄÖÜ][\w\-]+)?)")
 CAPITAL = re.compile(r"(?<![\w.])([A-ZÄÖÜ][a-zäöüß]{3,}|[A-Z]{3,6})(?![\w])")
 COMMON = set("""the this that with from when what where which will would should project projekt summary overview total page slide sheet table chart
@@ -42,7 +40,7 @@ def short_names(company):
     return out, initials if len(initials) >= 2 else ""
 
 
-def suggest(texts):
+def suggest(texts, rules):
     # A line end inside a name should not cut it in two.
     texts = [(p, re.sub(r"(?<=[\w,&])\n(?=\w)", " ", t) if ", page " in p or p.startswith("page ") else t) for p, t in texts]
     whole = "\n".join(t for _, t in texts)
@@ -88,18 +86,24 @@ def suggest(texts):
             names.append(entry)
         elif f"{base} {legal}" not in entry["forms"]:
             entry["forms"].insert(0, f"{base} {legal}")
-    names = merge(names)
+    names = [e for e in merge(names) if not any(f.casefold() in rules.kept for f in e["forms"])]
     count = Counter()
     for entry in names:
         count[entry["kind"]] += 1
-        entry["placeholder"] = placeholder(entry["kind"], count[entry["kind"]])
+        entry["placeholder"] = placeholder(entry["kind"], count[entry["kind"]], rules.labels)
     for i, person in enumerate(people, 1):
-        names.append({"kind": "person", "placeholder": f"Person {i}", "forms": [person, person.split()[-1]]})
+        names.append({"kind": "person", "placeholder": f"{rules.labels['person']} {i}", "forms": [person, person.split()[-1]]})
+    names = dedupe(names)
+    for e in names:      # a short name that also appears as an ordinary word, such as prompt or margin
+        words = [f for f in e["forms"] if " " not in f and len(f) > 3 and re.search(rf"(?<!\w){re.escape(f.lower())}(?!\w)", whole)]
+        if words:
+            e["forms"] = [f for f in e["forms"] if f not in words]
+            e["exact_case"] = words
     return {
-        "names": dedupe(names),
+        "names": names,
         "look_at": {
             "figures": tally(FIGURE, texts, exact=True),
-            "standout_statements": tally(STAND_OUT, texts),
+            "telling_statements": telling(texts, rules),
             "places": tally(PLACE, texts),
             "repeated_words": repeated(texts, names),
             "contact_data": sorted({m.group() for rx in (EMAIL, PHONE, IBAN, VAT, REGISTER) for m in re.finditer(rx, whole)}),
@@ -119,8 +123,8 @@ def merge(names):
     return out
 
 
-def placeholder(kind, n):
-    label = {"client": "Client", "supplier": "Supplier"}.get(kind, "Company")
+def placeholder(kind, n, labels):
+    label = labels.get(kind, labels["company"])
     return f"{label} {chr(64 + n)}" if kind == "client" and n <= 26 else f"{label} {n}"
 
 
@@ -130,6 +134,15 @@ def dedupe(names):
         e["forms"] = [f for f in dict.fromkeys(e["forms"]) if f.casefold() not in taken]
         taken |= {f.casefold() for f in e["forms"]}
     return [{k: e[k] for k in ("placeholder", "kind", "forms")} for e in names if e["forms"]]
+
+
+def telling(texts, rules):
+    rx, hits = rules.words("telling_words"), {}
+    for place, text in texts:
+        for line in re.split(r"\n|(?<=[a-zäöüß])\. ", text):
+            if rx.search(line) and " " in line.strip() and line.strip() != "Title Only":
+                hits.setdefault(" ".join(line.split()), place)
+    return [{"text": k, "place": v} for k, v in hits.items()]
 
 
 def tally(rx, texts, exact=False):

@@ -201,7 +201,7 @@ def clean(data, plan, log, file=""):
         for link in page.get_links():
             page.delete_link(link)
         for annot in list(page.annots() or []):
-            log.append({"place": f"comment on page {n}", "old": annot.info.get("content", ""), "new": "removed", "rule": "hidden data"})
+            log.append({"place": f"comment on page {n}", "old": annot.info.get("content", ""), "new": "removed", "rule": "comment"})
             page.delete_annot(annot)
         for xref, ext, raw in page_pictures(doc, page):
             if xref in done or (raw and digest(raw) in plan.keep_pictures):
@@ -257,8 +257,10 @@ def redact(page, plan, log):
         page.apply_redactions(**options)
         if plan.spans(page_chars(page)[0]):
             raise Blocked(f"Page {page.number + 1} holds a name that could not be deleted.")
+    rest = [c for c in page_chars(page)[1] if c is not None and not c[0].is_empty]
+    ends = [(piece[0][0], piece) for piece, _ in writes]
     for piece, new in writes:
-        write(page, piece, new)
+        write(page, piece, new, free_space(page, piece, rest, ends))
 
 
 def slanted(direction):
@@ -324,12 +326,24 @@ def simple(text):
     return "".join(out)
 
 
-def write(page, piece, new):
+def free_space(page, piece, rest, others):
+    """How far a label may run to the right before it meets other text, lines aside. Only for level text."""
+    _, direction, size, _, origin, _ = piece[0]
+    if direction[0] < .99 or page.rotation:
+        return 0
+    end = piece[-1][0].x1
+    boxes = [c[0] for c in rest] + [box for box, other in others if other is not piece]
+    right = [b.x0 for b in boxes if b.x0 >= end - 1 and b.y0 < origin.y - size * .1 and b.y1 > origin.y - size * .5]
+    return min(right + [page.rect.width - 20]) - origin.x - size * .3
+
+
+def write(page, piece, new, free=0):
     new = simple(new)
     _, direction, size, colour, origin, fontname = piece[0]
     font = "hebo" if "bold" in fontname.lower() else "helv"
     last = piece[-1]
     room = abs(pymupdf.Point(last[4]) - origin) + max(size * .3, last[0].width if not slanted(direction) and abs(direction[0]) > .5 else size * .5)
+    room = max(room, free)
     width = pymupdf.get_text_length(new, fontname=font, fontsize=size) or 1
     size = max(min(size, size * room / width), min(size, 5.5))
     rgb = tuple(((colour >> shift) & 255) / 255 for shift in (16, 8, 0))

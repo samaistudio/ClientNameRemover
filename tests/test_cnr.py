@@ -63,6 +63,7 @@ def text_of(data):
     ("Lumeno S.r.l., Italy", "Supplier 1, Italy"),
     ("see www.nordwall.example/a for more", "see [link] for more"),
     ("mail a.b@other.example now", "mail [email] now"),
+    ("a.b@other\u00adfirm.example", "[email]"),
     ("on 01.02.2026 we paid 12,500", "on 01.02.2026 we paid 12,500"),
     ("ISO 9001, 2024-2025, 10.5%", "ISO 9001, 2024-2025, 10.5%"),
     ("a north wall", "a north wall"),
@@ -225,3 +226,16 @@ def test_second_sample_set(tmp_path):
     answers = json.loads((HERE / "set2_answers.json").read_text(encoding="utf-8"))
     result = score.score(originals, tmp_path / "out", answers, json.loads((tmp_path / "pairs.json").read_text(encoding="utf-8")))
     assert result["files_open"] == 5 and not result["missed"] and not result["lost"] and not result["not_measured"]
+
+
+def test_procurement_demo(tmp_path):
+    """The demo files. All planted hints go. One harmless text is lost, because it sits in an Excel comment."""
+    demo = HERE.parent / "demo"
+    (tmp_path / "plan.json").write_text((demo / "plan.json").read_text(encoding="utf-8"), encoding="utf-8")
+    files = [str(f) for f in sorted((demo / "before").iterdir()) if f.suffix in (".pptx", ".xlsx", ".pdf")]
+    assert cli.main(["clean", *files, "--plan", str(tmp_path / "plan.json"), "--out", str(tmp_path / "out")]) == 0
+    answers = json.loads((HERE / "set3_answers.json").read_text(encoding="utf-8"))
+    pairs = json.loads((tmp_path / "pairs.json").read_text(encoding="utf-8"))
+    for folder in (tmp_path / "out", demo / "after"):
+        result = score.score(demo / "before", folder, answers, pairs)
+        assert result["files_open"] == 4 and not result["missed"] and len(result["lost"]) == 1, result["lost"]

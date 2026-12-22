@@ -36,6 +36,10 @@ def _names(place, text, raw, plan):
     folded = squeeze(text)
     for form, label in plan.forms:
         small = squeeze(form)
+        if form in plan.exact:
+            if re.search(rf"(?<![^\W\d_])(?:{re.escape(form)}|{re.escape(form.upper())})(?![^\W\d_])", text):
+                out.append(("leak", place, f'"{form}" is still there'))
+            continue
         if len(small) >= 6:
             if small in folded:
                 close = re.search(r"\W*".join(map(re.escape, small)), _plain(text))
@@ -60,7 +64,7 @@ def _names(place, text, raw, plan):
             if re.search(rf"(?<![\d.,]){rx}(?![\d]|[.,]\d)", text):
                 out.append(("leak", place, f"the figure {value} is still there"))
                 break
-    if "email" in plan.data.get("patterns", ["email"]) and re.search(r"[\w.+-]+@[\w-]+\.[a-z]{2,}", text):
+    if "email" in plan.data.get("patterns", ["email"]) and re.search(r"[\w.+-]+@[\w-]+(?:\.[\w-]+)*\.[a-z]{2,}", text.replace("\u00ad", "-")):
         out.append(("leak", place, "an email address is still there"))
     return out
 

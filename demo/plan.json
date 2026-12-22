@@ -1,0 +1,208 @@
+{
+ "names": [
+  {
+   "placeholder": "Client A",
+   "kind": "client",
+   "forms": [
+    "Ostravell Armaturen AG",
+    "Ostravell Armaturen",
+    "Ostravell",
+    "Aquilento"
+   ]
+  },
+  {
+   "placeholder": "Supplier 1",
+   "kind": "supplier",
+   "forms": [
+    "Prompt Kartonagen GmbH",
+    "Prompt Kartonagen"
+   ]
+  },
+  {
+   "placeholder": "Supplier 2",
+   "kind": "supplier",
+   "forms": [
+    "Silver Harrow Ltd",
+    "Silver Harrow"
+   ]
+  },
+  {
+   "placeholder": "Supplier 3",
+   "kind": "supplier",
+   "forms": [
+    "Nordische Faltkisten Kontor GmbH",
+    "Nordische Faltkisten Kontor",
+    "Nordische Faltkisten",
+    "Faltkisten Kontor",
+    "NFK"
+   ]
+  },
+  {
+   "placeholder": "Supplier 4",
+   "kind": "supplier",
+   "forms": [
+    "Tessmoor Holding SE",
+    "Tessmoor Holding",
+    "Tessmoor",
+    "Boxilio"
+   ]
+  },
+  {
+   "placeholder": "Supplier 5",
+   "kind": "supplier",
+   "forms": [
+    "Margin Paperworks Ltd",
+    "Margin Paperworks"
+   ]
+  },
+  {
+   "placeholder": "Person 1",
+   "kind": "person",
+   "forms": [
+    "Annika Drosselbrink",
+    "A. Drosselbrink",
+    "Drosselbrink"
+   ]
+  },
+  {
+   "placeholder": "Person 2",
+   "kind": "person",
+   "forms": [
+    "Priya Falkenrath",
+    "P. Falkenrath",
+    "Falkenrath",
+    "PF"
+   ]
+  },
+  {
+   "placeholder": "Person 3",
+   "kind": "person",
+   "forms": [
+    "Tobias Wendelhorst",
+    "T. Wendelhorst",
+    "Wendelhorst"
+   ]
+  }
+ ],
+ "hints": [
+  {
+   "find": "Prompt holds 35%",
+   "replace": "Supplier 1 holds 35%"
+  },
+  {
+   "find": "Final round with Prompt and NFK",
+   "replace": "Final round with Supplier 1 and Supplier 3"
+  },
+  {
+   "find": "Prompt keeps a small",
+   "replace": "Supplier 1 keeps a small"
+  },
+  {
+   "find": "as anchor against Margin",
+   "replace": "as anchor against Supplier 5"
+  },
+  {
+   "find": "Margin gave this price",
+   "replace": "Supplier 5 gave this price"
+  },
+  {
+   "find": "Nordische Faltkisten Kontor (NFK",
+   "replace": "Supplier 3 (short name removed"
+  },
+  {
+   "find": "Boxilio (Tessmoor",
+   "replace": "Supplier 4 (group brand"
+  },
+  {
+   "find": "Boxilio is the online brand of Tessmoor Holding SE",
+   "replace": "Supplier 4 is a brand of a larger group"
+  },
+  {
+   "find": "main plant in Brackenried",
+   "replace": "main plant"
+  },
+  {
+   "find": "Brackenried plant",
+   "replace": "main plant"
+  },
+  {
+   "find": "Brackenried",
+   "replace": "main plant"
+  },
+  {
+   "find": "across three plants",
+   "replace": "across several plants"
+  },
+  {
+   "find": "Packaging for the Aquilento shower range",
+   "replace": "Packaging for one product range"
+  },
+  {
+   "find": "Insert for Aquilento gift set",
+   "replace": "Insert for gift set"
+  },
+  {
+   "find": "Europe's second largest maker of thermostatic shower valves",
+   "replace": "A large manufacturer of technical products"
+  },
+  {
+   "find": "was founded in 1887 as a bell foundry",
+   "replace": "has a long history"
+  },
+  {
+   "find": "The group has been listed in the MDAX since March 2019",
+   "replace": "The group reports to outside investors"
+  },
+  {
+   "find": "The supplier operates the oldest corrugator still running in northern Germany",
+   "replace": "The supplier operates an older corrugator"
+  },
+  {
+   "find": "the buyer made headlines with the record burst pipe test at the Hanover trade fair in 2023",
+   "replace": "an internal review by the buyer"
+  },
+  {
+   "find": "One of the bidders is owned by a monastery foundation",
+   "replace": "One of the bidders has a complex ownership structure"
+  },
+  {
+   "find": "the client fitted the taps in the athletes' village of the Paris 2024 Games",
+   "replace": "the client supplied a well-known project"
+  },
+  {
+   "find": "the flood of July 2021 stopped production for eleven weeks",
+   "replace": "an outage stopped production for several weeks in the past"
+  },
+  {
+   "find": "had a warehouse fire on 14 February 2022 that was on the national news",
+   "replace": "had a supply disruption in the past"
+  },
+  {
+   "find": "Only manufacturer in its sector that runs its own museum of water taps",
+   "replace": "Manufacturer with a long tradition"
+  },
+  {
+   "find": "FA-2026-81935",
+   "replace": "[contract number]"
+  },
+  {
+   "find": "FA-2023-70418",
+   "replace": "[contract number]"
+  }
+ ],
+ "numbers": [
+  {
+   "value": "847.3",
+   "replace": "800"
+  },
+  {
+   "value": "4218",
+   "replace": "4000"
+  }
+ ],
+ "keep_pictures": [
+  "cf5f64f975f9d536",
+  "116f9aa8ea038e39"
+ ],
+ "remove_drawings": []
+}

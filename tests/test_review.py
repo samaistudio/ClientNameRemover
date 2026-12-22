@@ -246,3 +246,11 @@ def test_the_rest_of_a_pdf_line_does_not_move():
     data = one_page(lambda p: p.insert_text((60, 100), "Paid to Nordwall for lamps", fontsize=11))
     where = [next(w[0] for w in pymupdf.open(stream=d)[0].get_text("words") if w[4] == "lamps") for d in (data, pdf.clean(data, plan(), []))]
     assert abs(where[0] - where[1]) < 0.2
+
+
+def test_label_uses_the_free_space_next_to_a_short_name():
+    data = one_page(lambda p: [p.insert_text((50, 100), "NWK", fontsize=10), p.insert_text((200, 100), "17.2", fontsize=10),
+                               p.insert_text((50, 130), "NWK sells", fontsize=10)])
+    page = pymupdf.open(stream=pdf.clean(data, plan(), []))[0]
+    sizes = [s["size"] for b in page.get_text("dict")["blocks"] for line in b["lines"] for s in line["spans"] if "Client" in s["text"]]
+    assert sorted(round(s, 1) for s in sizes)[1] == 10 and min(sizes) < 10

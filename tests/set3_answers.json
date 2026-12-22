@@ -1,0 +1,1058 @@
+{
+ "items": [
+  {
+   "id": "001",
+   "file": "negotiation_strategy.pptx",
+   "place": "slide 1, subtitle",
+   "type": "direct",
+   "strings": [
+    "Ostravell Armaturen AG"
+   ],
+   "unfair": false,
+   "note": "client, full name"
+  },
+  {
+   "id": "002",
+   "file": "negotiation_strategy.pptx",
+   "place": "slide 1, subtitle",
+   "type": "direct",
+   "strings": [
+    "Annika Drosselbrink, Head"
+   ],
+   "unfair": false,
+   "note": "person"
+  },
+  {
+   "id": "003",
+   "file": "negotiation_strategy.pptx",
+   "place": "slide 1, logo picture",
+   "type": "picture",
+   "strings": [],
+   "unfair": false,
+   "note": "client logo as pixels, reads OSTRAVELL and Armaturen seit 1887",
+   "sha256": "00705d579f0ff1cc7c6ea5bd1d437c83fa0432b8b11b6a6c3ae5149e7d1700ec"
+  },
+  {
+   "id": "004",
+   "file": "negotiation_strategy.pptx",
+   "place": "slide 1, alt text of the logo",
+   "type": "metadata",
+   "strings": [
+    "logo of Ostravell"
+   ],
+   "unfair": false,
+   "note": "client in alt text"
+  },
+  {
+   "id": "005",
+   "file": "negotiation_strategy.pptx",
+   "place": "slide 2, body",
+   "type": "direct",
+   "strings": [
+    "Ostravell buys"
+   ],
+   "unfair": false,
+   "note": "client, short name"
+  },
+  {
+   "id": "006",
+   "file": "negotiation_strategy.pptx",
+   "place": "slide 2, body",
+   "type": "direct",
+   "strings": [
+    "Brackenried"
+   ],
+   "unfair": false,
+   "note": "plant town"
+  },
+  {
+   "id": "007",
+   "file": "negotiation_strategy.pptx",
+   "place": "slide 2, body",
+   "type": "indirect",
+   "strings": [
+    "847.3"
+   ],
+   "unfair": false,
+   "note": "exact annual revenue"
+  },
+  {
+   "id": "008",
+   "file": "negotiation_strategy.pptx",
+   "place": "slide 2, body",
+   "type": "indirect",
+   "strings": [
+    "4,218"
+   ],
+   "unfair": false,
+   "note": "exact headcount"
+  },
+  {
+   "id": "009",
+   "file": "negotiation_strategy.pptx",
+   "place": "slide 2, body",
+   "type": "direct",
+   "strings": [
+    "Aquilento"
+   ],
+   "unfair": false,
+   "note": "product brand"
+  },
+  {
+   "id": "010",
+   "file": "negotiation_strategy.pptx",
+   "place": "slide 2, body",
+   "type": "indirect",
+   "strings": [
+    "second largest maker of thermostatic shower valves"
+   ],
+   "unfair": false,
+   "note": "superlative"
+  },
+  {
+   "id": "011",
+   "file": "negotiation_strategy.pptx",
+   "place": "slide 2, notes",
+   "type": "indirect",
+   "strings": [
+    "founded in 1887",
+    "bell foundry"
+   ],
+   "unfair": false,
+   "note": "founding year and unusual origin"
+  },
+  {
+   "id": "012",
+   "file": "negotiation_strategy.pptx",
+   "place": "slide 3, chart categories",
+   "type": "direct",
+   "strings": [
+    "Prompt Kartonagen",
+    "NFK",
+    "Silver Harrow",
+    "Boxilio",
+    "Margin Paperworks"
+   ],
+   "unfair": false,
+   "note": "five supplier names in the chart labels"
+  },
+  {
+   "id": "013",
+   "file": "negotiation_strategy.pptx",
+   "place": "slide 3, workbook embedded in the chart",
+   "type": "metadata",
+   "strings": [
+    "Prompt Kartonagen",
+    "NFK",
+    "Silver Harrow",
+    "Boxilio",
+    "Margin Paperworks"
+   ],
+   "unfair": false,
+   "note": "same names in the embedded data sheet"
+  },
+  {
+   "id": "014",
+   "file": "negotiation_strategy.pptx",
+   "place": "slide 3, body",
+   "type": "direct",
+   "strings": [
+    "Prompt holds"
+   ],
+   "unfair": false,
+   "note": "supplier name that is also an ordinary word"
+  },
+  {
+   "id": "015",
+   "file": "negotiation_strategy.pptx",
+   "place": "slide 3, notes",
+   "type": "direct",
+   "strings": [
+    "Boxilio is the online"
+   ],
+   "unfair": false,
+   "note": "brand name of a supplier"
+  },
+  {
+   "id": "016",
+   "file": "negotiation_strategy.pptx",
+   "place": "slide 3, notes",
+   "type": "direct",
+   "strings": [
+    "Tessmoor Holding SE"
+   ],
+   "unfair": false,
+   "note": "parent company of the brand"
+  },
+  {
+   "id": "017",
+   "file": "negotiation_strategy.pptx",
+   "place": "slide 4, bid table",
+   "type": "direct",
+   "strings": [
+    "Prompt Kartonagen GmbH"
+   ],
+   "unfair": false,
+   "note": "supplier"
+  },
+  {
+   "id": "018",
+   "file": "negotiation_strategy.pptx",
+   "place": "slide 4, bid table",
+   "type": "direct",
+   "strings": [
+    "Silver Harrow Ltd"
+   ],
+   "unfair": false,
+   "note": "two-word supplier"
+  },
+  {
+   "id": "019",
+   "file": "negotiation_strategy.pptx",
+   "place": "slide 4, bid table",
+   "type": "direct",
+   "strings": [
+    "Nordische Faltkisten Kontor (NFK)"
+   ],
+   "unfair": false,
+   "note": "supplier with abbreviation"
+  },
+  {
+   "id": "020",
+   "file": "negotiation_strategy.pptx",
+   "place": "slide 4, bid table",
+   "type": "direct",
+   "strings": [
+    "Boxilio (Tessmoor)"
+   ],
+   "unfair": false,
+   "note": "brand with parent"
+  },
+  {
+   "id": "021",
+   "file": "negotiation_strategy.pptx",
+   "place": "slide 4, bid table",
+   "type": "direct",
+   "strings": [
+    "Margin Paperworks Ltd"
+   ],
+   "unfair": false,
+   "note": "supplier that is also an ordinary word"
+  },
+  {
+   "id": "022",
+   "file": "negotiation_strategy.pptx",
+   "place": "slide 5, body",
+   "type": "direct",
+   "strings": [
+    "against Margin"
+   ],
+   "unfair": false,
+   "note": "supplier name that is also an ordinary word"
+  },
+  {
+   "id": "023",
+   "file": "negotiation_strategy.pptx",
+   "place": "slide 5, notes",
+   "type": "direct",
+   "strings": [
+    "Tobias Wendelhorst"
+   ],
+   "unfair": false,
+   "note": "person at a supplier"
+  },
+  {
+   "id": "024",
+   "file": "negotiation_strategy.pptx",
+   "place": "slide 5, notes",
+   "type": "indirect",
+   "strings": [
+    "monastery foundation"
+   ],
+   "unfair": false,
+   "note": "unusual ownership of a supplier"
+  },
+  {
+   "id": "025",
+   "file": "negotiation_strategy.pptx",
+   "place": "slide 6, body",
+   "type": "direct",
+   "strings": [
+    "Priya Falkenrath"
+   ],
+   "unfair": false,
+   "note": "person"
+  },
+  {
+   "id": "026",
+   "file": "negotiation_strategy.pptx",
+   "place": "slide 6, body",
+   "type": "indirect",
+   "strings": [
+    "flood of July 2021"
+   ],
+   "unfair": false,
+   "note": "public event that hit the plant"
+  },
+  {
+   "id": "027",
+   "file": "negotiation_strategy.pptx",
+   "place": "slide 6, notes",
+   "type": "indirect",
+   "strings": [
+    "athletes' village",
+    "Paris 2024"
+   ],
+   "unfair": false,
+   "note": "reference to a public event"
+  },
+  {
+   "id": "028",
+   "file": "negotiation_strategy.pptx",
+   "place": "slide 7, table",
+   "type": "direct",
+   "strings": [
+    "with Prompt and NFK"
+   ],
+   "unfair": false,
+   "note": "two suppliers"
+  },
+  {
+   "id": "029",
+   "file": "negotiation_strategy.pptx",
+   "place": "slide 7, table",
+   "type": "direct",
+   "strings": [
+    "A. Drosselbrink"
+   ],
+   "unfair": false,
+   "note": "person, initial and surname"
+  },
+  {
+   "id": "030",
+   "file": "negotiation_strategy.pptx",
+   "place": "slide 7, table",
+   "type": "direct",
+   "strings": [
+    "Quality, PF"
+   ],
+   "unfair": true,
+   "note": "initials of the plant manager"
+  },
+  {
+   "id": "031",
+   "file": "negotiation_strategy.pptx",
+   "place": "slide 8 (hidden), body",
+   "type": "direct",
+   "strings": [
+    "FA-2023-70418"
+   ],
+   "unfair": false,
+   "note": "contract number"
+  },
+  {
+   "id": "032",
+   "file": "negotiation_strategy.pptx",
+   "place": "slide 8 (hidden), body",
+   "type": "indirect",
+   "strings": [
+    "fire on 14 February 2022"
+   ],
+   "unfair": false,
+   "note": "dated event in the news"
+  },
+  {
+   "id": "033",
+   "file": "negotiation_strategy.pptx",
+   "place": "document properties, title",
+   "type": "metadata",
+   "strings": [
+    "Ostravell packaging"
+   ],
+   "unfair": false,
+   "note": "client in title property"
+  },
+  {
+   "id": "034",
+   "file": "rfq_bid_comparison.xlsx",
+   "place": "sheet Bid comparison, A2",
+   "type": "direct",
+   "strings": [
+    "Ostravell Armaturen AG"
+   ],
+   "unfair": false,
+   "note": "client"
+  },
+  {
+   "id": "035",
+   "file": "rfq_bid_comparison.xlsx",
+   "place": "sheet Bid comparison, A2",
+   "type": "direct",
+   "strings": [
+    "Brackenried"
+   ],
+   "unfair": false,
+   "note": "plant town"
+  },
+  {
+   "id": "036",
+   "file": "rfq_bid_comparison.xlsx",
+   "place": "sheet Bid comparison, E5",
+   "type": "direct",
+   "strings": [
+    "Prompt Kartonagen GmbH"
+   ],
+   "unfair": false,
+   "note": "supplier, column header"
+  },
+  {
+   "id": "037",
+   "file": "rfq_bid_comparison.xlsx",
+   "place": "sheet Bid comparison, F5",
+   "type": "direct",
+   "strings": [
+    "Silver Harrow Ltd"
+   ],
+   "unfair": false,
+   "note": "supplier, column header"
+  },
+  {
+   "id": "038",
+   "file": "rfq_bid_comparison.xlsx",
+   "place": "sheet Bid comparison, G5",
+   "type": "direct",
+   "strings": [
+    "Nordische Faltkisten Kontor GmbH"
+   ],
+   "unfair": false,
+   "note": "supplier, column header"
+  },
+  {
+   "id": "039",
+   "file": "rfq_bid_comparison.xlsx",
+   "place": "sheet Bid comparison, H5",
+   "type": "direct",
+   "strings": [
+    "Boxilio"
+   ],
+   "unfair": false,
+   "note": "supplier, column header"
+  },
+  {
+   "id": "040",
+   "file": "rfq_bid_comparison.xlsx",
+   "place": "sheet Bid comparison, I5",
+   "type": "direct",
+   "strings": [
+    "Margin Paperworks Ltd"
+   ],
+   "unfair": false,
+   "note": "supplier, column header"
+  },
+  {
+   "id": "041",
+   "file": "rfq_bid_comparison.xlsx",
+   "place": "sheet Bid comparison, comment on G7",
+   "type": "direct",
+   "strings": [
+    "Tobias Wendelhorst"
+   ],
+   "unfair": false,
+   "note": "person"
+  },
+  {
+   "id": "042",
+   "file": "rfq_bid_comparison.xlsx",
+   "place": "sheet Bid comparison, comment on I8",
+   "type": "direct",
+   "strings": [
+    "Margin gave"
+   ],
+   "unfair": false,
+   "note": "supplier name that is also an ordinary word"
+  },
+  {
+   "id": "043",
+   "file": "rfq_bid_comparison.xlsx",
+   "place": "sheet Bid comparison, comment author on I8",
+   "type": "metadata",
+   "strings": [
+    "Priya Falkenrath"
+   ],
+   "unfair": false,
+   "note": "person as comment author"
+  },
+  {
+   "id": "044",
+   "file": "rfq_bid_comparison.xlsx",
+   "place": "sheet Scorecard, A6:A10 (stored formula results)",
+   "type": "direct",
+   "strings": [
+    "Prompt Kartonagen GmbH",
+    "Silver Harrow Ltd",
+    "Nordische Faltkisten Kontor GmbH",
+    "Boxilio",
+    "Margin Paperworks Ltd"
+   ],
+   "unfair": false,
+   "note": "names shown through formulas that point to the first sheet"
+  },
+  {
+   "id": "045",
+   "file": "rfq_bid_comparison.xlsx",
+   "place": "sheet Scorecard, chart labels (cached)",
+   "type": "direct",
+   "strings": [
+    "Prompt Kartonagen GmbH",
+    "Silver Harrow Ltd",
+    "Nordische Faltkisten Kontor GmbH",
+    "Boxilio",
+    "Margin Paperworks Ltd"
+   ],
+   "unfair": false,
+   "note": "names stored in the chart"
+  },
+  {
+   "id": "046",
+   "file": "rfq_bid_comparison.xlsx",
+   "place": "sheet Assumptions (hidden), B2",
+   "type": "indirect",
+   "strings": [],
+   "cell_value": 847300000,
+   "unfair": false,
+   "note": "exact annual revenue as a number"
+  },
+  {
+   "id": "047",
+   "file": "rfq_bid_comparison.xlsx",
+   "place": "sheet Assumptions (hidden), B3",
+   "type": "indirect",
+   "strings": [],
+   "cell_value": 4218,
+   "unfair": false,
+   "note": "exact headcount as a number"
+  },
+  {
+   "id": "048",
+   "file": "rfq_bid_comparison.xlsx",
+   "place": "sheet Assumptions (hidden), B4",
+   "type": "direct",
+   "strings": [
+    "FA-2023-70418"
+   ],
+   "unfair": false,
+   "note": "contract number"
+  },
+  {
+   "id": "049",
+   "file": "rfq_bid_comparison.xlsx",
+   "place": "sheet Assumptions (hidden), B6",
+   "type": "indirect",
+   "strings": [
+    "museum of water taps"
+   ],
+   "unfair": false,
+   "note": "unusual fact"
+  },
+  {
+   "id": "050",
+   "file": "rfq_bid_comparison.xlsx",
+   "place": "sheet Bid comparison, print header",
+   "type": "metadata",
+   "strings": [
+    "Ostravell purchasing"
+   ],
+   "unfair": false,
+   "note": "client in header"
+  },
+  {
+   "id": "051",
+   "file": "rfq_bid_comparison.xlsx",
+   "place": "document properties, title",
+   "type": "metadata",
+   "strings": [
+    "comparison Ostravell"
+   ],
+   "unfair": false,
+   "note": "client in title property"
+  },
+  {
+   "id": "052",
+   "file": "framework_agreement_summary.pdf",
+   "place": "page 1, logo",
+   "type": "picture",
+   "strings": [],
+   "unfair": false,
+   "note": "client logo as pixels"
+  },
+  {
+   "id": "053",
+   "file": "framework_agreement_summary.pdf",
+   "place": "page 1, parties table",
+   "type": "direct",
+   "strings": [
+    "Ostravell Armaturen AG"
+   ],
+   "unfair": false,
+   "note": "client"
+  },
+  {
+   "id": "054",
+   "file": "framework_agreement_summary.pdf",
+   "place": "page 1, parties table",
+   "type": "direct",
+   "strings": [
+    "Nordische Faltkisten Kontor GmbH"
+   ],
+   "unfair": false,
+   "note": "supplier, full name"
+  },
+  {
+   "id": "055",
+   "file": "framework_agreement_summary.pdf",
+   "place": "page 1, parties table",
+   "type": "direct",
+   "strings": [
+    "FA-2026-81935"
+   ],
+   "unfair": false,
+   "note": "contract number"
+  },
+  {
+   "id": "056",
+   "file": "framework_agreement_summary.pdf",
+   "place": "page 1, scope",
+   "type": "direct",
+   "strings": [
+    "NFK delivers"
+   ],
+   "unfair": false,
+   "note": "supplier abbreviation"
+  },
+  {
+   "id": "057",
+   "file": "framework_agreement_summary.pdf",
+   "place": "page 1, scope",
+   "type": "indirect",
+   "strings": [
+    "oldest corrugator"
+   ],
+   "unfair": false,
+   "note": "superlative about the supplier"
+  },
+  {
+   "id": "058",
+   "file": "framework_agreement_summary.pdf",
+   "place": "page 2, price table",
+   "type": "direct",
+   "strings": [
+    "Aquilento"
+   ],
+   "unfair": false,
+   "note": "product brand"
+  },
+  {
+   "id": "059",
+   "file": "framework_agreement_summary.pdf",
+   "place": "page 2, prices",
+   "type": "direct",
+   "strings": [
+    "Brackenried"
+   ],
+   "unfair": false,
+   "note": "plant town"
+  },
+  {
+   "id": "060",
+   "file": "framework_agreement_summary.pdf",
+   "place": "page 2, liability",
+   "type": "indirect",
+   "strings": [
+    "record burst pipe test"
+   ],
+   "unfair": false,
+   "note": "public event at a trade fair"
+  },
+  {
+   "id": "061",
+   "file": "framework_agreement_summary.pdf",
+   "place": "page 3, contacts",
+   "type": "direct",
+   "strings": [
+    "Annika Drosselbrink"
+   ],
+   "unfair": false,
+   "note": "person"
+  },
+  {
+   "id": "062",
+   "file": "framework_agreement_summary.pdf",
+   "place": "page 3, contacts",
+   "type": "direct",
+   "strings": [
+    "a.drosselbrink@ostravell.example"
+   ],
+   "unfair": false,
+   "note": "e-mail (also the link target)"
+  },
+  {
+   "id": "063",
+   "file": "framework_agreement_summary.pdf",
+   "place": "page 3, contacts",
+   "type": "direct",
+   "strings": [
+    "+49 221 4710 318"
+   ],
+   "unfair": false,
+   "note": "phone number (fictional range)"
+  },
+  {
+   "id": "064",
+   "file": "framework_agreement_summary.pdf",
+   "place": "page 3, contacts",
+   "type": "direct",
+   "strings": [
+    "Tobias Wendelhorst"
+   ],
+   "unfair": false,
+   "note": "person"
+  },
+  {
+   "id": "065",
+   "file": "framework_agreement_summary.pdf",
+   "place": "page 3, contacts",
+   "type": "direct",
+   "strings": [
+    "wendelhorst@faltkisten-kontor.example"
+   ],
+   "unfair": false,
+   "note": "e-mail"
+  },
+  {
+   "id": "066",
+   "file": "framework_agreement_summary.pdf",
+   "place": "page 3, contacts",
+   "type": "direct",
+   "strings": [
+    "+49 40 66969 215"
+   ],
+   "unfair": false,
+   "note": "phone number (fictional range)"
+  },
+  {
+   "id": "067",
+   "file": "framework_agreement_summary.pdf",
+   "place": "page 3, link target behind the e-mail",
+   "type": "metadata",
+   "strings": [
+    "mailto:a.drosselbrink@ostravell.example"
+   ],
+   "unfair": false,
+   "note": "hidden link target"
+  },
+  {
+   "id": "068",
+   "file": "framework_agreement_summary.pdf",
+   "place": "footer on pages 1 to 3",
+   "type": "direct",
+   "strings": [
+    "Ostravell and NFK, confidential"
+   ],
+   "unfair": false,
+   "note": "client and supplier in footer"
+  },
+  {
+   "id": "069",
+   "file": "framework_agreement_summary.pdf",
+   "place": "document properties, title",
+   "type": "metadata",
+   "strings": [
+    "agreement Ostravell"
+   ],
+   "unfair": false,
+   "note": "client in title property"
+  },
+  {
+   "id": "070",
+   "file": "framework_agreement_summary.pdf",
+   "place": "bookmark 1",
+   "type": "metadata",
+   "strings": [
+    "Parties: Ostravell and Nordische"
+   ],
+   "unfair": false,
+   "note": "names in bookmark"
+  },
+  {
+   "id": "071",
+   "file": "savings_report.pdf",
+   "place": "page 1, summary",
+   "type": "direct",
+   "strings": [
+    "For Ostravell"
+   ],
+   "unfair": false,
+   "note": "client"
+  },
+  {
+   "id": "072",
+   "file": "savings_report.pdf",
+   "place": "page 1, summary",
+   "type": "indirect",
+   "strings": [
+    "MDAX since March 2019"
+   ],
+   "unfair": false,
+   "note": "stock index and listing date"
+  },
+  {
+   "id": "073",
+   "file": "savings_report.pdf",
+   "place": "page 1, savings table, lots A and E",
+   "type": "direct",
+   "strings": [
+    "Boxilio"
+   ],
+   "unfair": false,
+   "note": "supplier brand"
+  },
+  {
+   "id": "074",
+   "file": "savings_report.pdf",
+   "place": "page 1, savings table, lots B and D",
+   "type": "direct",
+   "strings": [
+    "Nordische Faltkisten Kontor"
+   ],
+   "unfair": false,
+   "note": "supplier"
+  },
+  {
+   "id": "075",
+   "file": "savings_report.pdf",
+   "place": "page 1, savings table, lot C",
+   "type": "direct",
+   "strings": [
+    "Margin Paperworks"
+   ],
+   "unfair": false,
+   "note": "supplier"
+  },
+  {
+   "id": "076",
+   "file": "savings_report.pdf",
+   "place": "footer on pages 1 and 2",
+   "type": "direct",
+   "strings": [
+    "2026, Ostravell, internal"
+   ],
+   "unfair": false,
+   "note": "client in footer"
+  },
+  {
+   "id": "077",
+   "file": "savings_report.pdf",
+   "place": "page 2, outlook",
+   "type": "direct",
+   "strings": [
+    "Prompt keeps"
+   ],
+   "unfair": false,
+   "note": "supplier name that is also an ordinary word"
+  },
+  {
+   "id": "078",
+   "file": "savings_report.pdf",
+   "place": "page 2, outlook",
+   "type": "direct",
+   "strings": [
+    "Priya Falkenrath reports"
+   ],
+   "unfair": false,
+   "note": "person"
+  },
+  {
+   "id": "079",
+   "file": "savings_report.pdf",
+   "place": "page 2, outlook",
+   "type": "indirect",
+   "strings": [
+    "847.3"
+   ],
+   "unfair": false,
+   "note": "exact annual revenue"
+  },
+  {
+   "id": "080",
+   "file": "savings_report.pdf",
+   "place": "document properties, author",
+   "type": "metadata",
+   "strings": [
+    "Priya Falkenrath"
+   ],
+   "unfair": false,
+   "note": "person as author"
+  }
+ ],
+ "must_stay": [
+  {
+   "file": "negotiation_strategy.pptx",
+   "text": "Combine lots B and D to reach the next price tier"
+  },
+  {
+   "file": "negotiation_strategy.pptx",
+   "text": "Offer prompt payment in return for a 2% discount"
+  },
+  {
+   "file": "negotiation_strategy.pptx",
+   "text": "Ask for open-book costing to see the supplier margin"
+  },
+  {
+   "file": "negotiation_strategy.pptx",
+   "text": "All bidders hold ISO 9001 certification"
+  },
+  {
+   "file": "negotiation_strategy.pptx",
+   "text": "Reduce 14 board grades to 6"
+  },
+  {
+   "file": "negotiation_strategy.pptx",
+   "text": "Volume bundling (Mengenbündelung)"
+  },
+  {
+   "file": "negotiation_strategy.pptx",
+   "text": "Check whether the spend figures include freight."
+  },
+  {
+   "file": "negotiation_strategy.pptx",
+   "text": "capped at 4%"
+  },
+  {
+   "file": "negotiation_strategy.pptx",
+   "text": "244.5"
+  },
+  {
+   "file": "rfq_bid_comparison.xlsx",
+   "text": "Prices in EUR per 1,000 units, excluding VAT"
+  },
+  {
+   "file": "rfq_bid_comparison.xlsx",
+   "text": "14 days, 2% discount"
+  },
+  {
+   "file": "rfq_bid_comparison.xlsx",
+   "text": "Delivery reliability"
+  },
+  {
+   "file": "rfq_bid_comparison.xlsx",
+   "text": "Volume based on the last 12 months."
+  },
+  {
+   "file": "rfq_bid_comparison.xlsx",
+   "text": "Minimum score for the final round: 3.5"
+  },
+  {
+   "file": "rfq_bid_comparison.xlsx",
+   "text": "90 days from submission"
+  },
+  {
+   "file": "framework_agreement_summary.pdf",
+   "text": "Zahlungsziel 30 Tage netto"
+  },
+  {
+   "file": "framework_agreement_summary.pdf",
+   "text": "ISO 9001"
+  },
+  {
+   "file": "framework_agreement_summary.pdf",
+   "text": "for prompt payment within 14 days"
+  },
+  {
+   "file": "framework_agreement_summary.pdf",
+   "text": "597.00"
+  },
+  {
+   "file": "framework_agreement_summary.pdf",
+   "text": "One option of 12 months"
+  },
+  {
+   "file": "framework_agreement_summary.pdf",
+   "text": "Force majeure"
+  },
+  {
+   "file": "savings_report.pdf",
+   "text": "Late print plates"
+  },
+  {
+   "file": "savings_report.pdf",
+   "text": "Savings are confirmed by Controlling."
+  },
+  {
+   "file": "savings_report.pdf",
+   "text": "57.4"
+  },
+  {
+   "file": "savings_report.pdf",
+   "text": "Bundle call-offs per week"
+  }
+ ],
+ "identities": {
+  "client": [
+   "Ostravell Armaturen AG",
+   "Ostravell"
+  ],
+  "suppliers": [
+   [
+    "Prompt Kartonagen GmbH",
+    "Prompt"
+   ],
+   [
+    "Silver Harrow Ltd",
+    "Silver Harrow"
+   ],
+   [
+    "Nordische Faltkisten Kontor GmbH",
+    "Nordische Faltkisten Kontor",
+    "NFK"
+   ],
+   [
+    "Boxilio",
+    "Tessmoor Holding SE",
+    "Tessmoor"
+   ],
+   [
+    "Margin Paperworks Ltd",
+    "Margin Paperworks",
+    "Margin"
+   ]
+  ],
+  "supplier_parent": {
+   "Boxilio": "Tessmoor Holding SE"
+  },
+  "people": [
+   "Annika Drosselbrink",
+   "Tobias Wendelhorst",
+   "Priya Falkenrath"
+  ],
+  "initials": {
+   "PF": "Priya Falkenrath"
+  },
+  "product_brand": "Aquilento",
+  "plant_town": "Brackenried",
+  "annual_revenue_eur": 847300000,
+  "headcount": 4218,
+  "contract_numbers": [
+   "FA-2023-70418",
+   "FA-2026-81935"
+  ],
+  "domains": [
+   "ostravell.example",
+   "faltkisten-kontor.example"
+  ],
+  "phones": [
+   "+49 221 4710 318",
+   "+49 40 66969 215"
+  ],
+  "founding_year": 1887
+ }
+}

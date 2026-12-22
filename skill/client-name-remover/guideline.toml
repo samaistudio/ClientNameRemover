@@ -1,0 +1,48 @@
+# Cleaning guideline
+#
+# The rules of your team. Edit this file, no programming needed.
+# Lines that start with # are notes. Every project keeps a copy of the
+# guideline it was cleaned with.
+
+# What names turn into. "Client" becomes Client A, Client B and so on,
+# "Supplier" becomes Supplier 1, Supplier 2 and so on.
+[labels]
+client = "Client"
+supplier = "Supplier"
+person = "Person"
+company = "Company"      # used while it is not clear if it is a client or a supplier
+
+[remove]
+# Contact data that always goes: email, phone, iban, vat, register
+contact_data = ["email", "phone", "iban", "vat", "register"]
+# Speaker notes: "clean" keeps the text without the names, "remove" deletes them
+speaker_notes = "clean"
+# Hidden slides and sheets: "report" lists them, "stop" fails the check until they are gone
+hidden_content = "report"
+
+# Never remove these, and do not point at them in the report.
+[keep]
+words = ["ISO 9001", "ISO 14001", "Incoterms", "Excel", "PowerPoint"]
+
+# Texts that are replaced in every project. Copy the block to add more.
+# [[always_replace]]
+# find = "Our Internal Team Name"
+# replace = "the project team"
+
+[review]
+# Exact figures close to these words can identify a client. The report asks for each one.
+sensitive_figures = ["revenue", "turnover", "sales", "employees", "headcount", "Umsatz", "Mitarbeiter", "Mitarbeitende", "Beschäftigte"]
+# Statements with these words can give a client away.
+telling_words = ["largest", "biggest", "the only", "oldest", "leading", "market leader", "family owned", "listed", "founded", "trade fair", "lawsuit",
+                 "größte", "einzige", "älteste", "führend", "Marktführer", "Familienunternehmen", "gegründet"]
+# Signs that a file is not finished.
+unfinished = ["TBD", "TODO", "to be confirmed", "lorem ipsum", "draft", "Entwurf", "XXX", "#REF!", "#NAME?", "#DIV/0!", "#VALUE!"]
+
+# The person who releases the files goes through this list.
+checklist = [
+  "I opened every cleaned file and looked at every page, slide and sheet.",
+  "No logo, photo or drawing shows a client, a supplier or a product.",
+  "Somebody who knows this market could not guess the client from the facts that are left.",
+  "Rounded figures still make sense and can not be worked out from other numbers in the file.",
+  "The content is complete, correct and useful for a team that does not know the project.",
+]

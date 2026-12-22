@@ -19,6 +19,9 @@ import pypdf
 from pptx import Presentation
 
 
+TIGHT = re.compile(r"[\s\u00a0\u00ad\u2010-\u2015\-]")
+
+
 def norm(text):
     text = unicodedata.normalize("NFC", text)
     return re.sub(r"[\s\u00a0\u00ad\u200b]+", " ", text).casefold()
@@ -88,7 +91,7 @@ def strings(obj, depth):
 def load(path):
     data = path.read_bytes()
     text, numbers, pictures = pdf_text(data) if path.suffix == ".pdf" else office_text(data)
-    return norm(text), numbers, pictures
+    return norm(text), numbers, pictures, TIGHT.sub("", unicodedata.normalize("NFC", text).casefold()) if path.suffix == ".pdf" else ""
 
 
 def drawings(path):
@@ -120,12 +123,16 @@ def score(originals, cleaned, answers, pairs):
     result = {"files": len(pairs), "files_open": sum(opens(p) for p in pairs.values()), "types": {}, "missed": [], "not_measured": [], "lost": []}
 
     def present(item, side):
-        text, numbers, pictures = side[item["file"]]
+        text, numbers, pictures, _ = side[item["file"]]
         if item.get("cell_value") is not None and any(abs(n - float(item["cell_value"])) < 1e-6 for n in numbers):
             return True
         if item.get("sha256"):
             return item["sha256"] in pictures
-        return any(norm(s) in text for s in item.get("strings", []))
+        if any(norm(s) in text for s in item.get("strings", [])):
+            return True
+        # Long texts may wrap in a PDF table, and some fonts store hyphens in other ways. Compare once more without both.
+        tight = side[item["file"]][3]
+        return any(len(s) >= 10 and TIGHT.sub("", s.casefold()) in tight for s in item.get("strings", []))
 
     for item in answers["items"]:
         if item["file"] not in pairs:
@@ -139,7 +146,7 @@ def score(originals, cleaned, answers, pairs):
             if not gone:
                 result["missed"].append(item)
             continue
-        if item["type"] == "picture" and not item.get("strings"):
+        if item["type"] == "picture" and not item.get("strings") and not item.get("sha256"):
             gone = not (before[item["file"]][2] & after[item["file"]][2])
             row["planted"] += 1
             row["removed"] += gone

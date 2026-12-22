@@ -32,6 +32,6 @@ A short search did not turn up a free, local tool that covers all three file typ
 
 - Pictures are replaced unless listed. A lost picture is annoying, a leaked logo is worse.
 - Comments, file properties, attachments, links and custom data are always removed.
-- Speaker notes are cleaned, not deleted. The plan can change that.
+- Speaker notes are cleaned, not deleted. The team guideline can change that.
 - Macros, videos and unknown embedded objects stop the file.
 - PyMuPDF does the PDF removal because it deletes the letters from the page. Its licence is AGPL or commercial. A company would have to look at that before using it.

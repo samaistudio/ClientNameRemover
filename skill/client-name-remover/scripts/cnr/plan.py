@@ -19,7 +19,7 @@ TLD = "de|com|eu|net|org|io|at|ch|fr|it|nl|be|es|pl|dk|se|no|fi|uk|cz|biz|info|t
 EMAIL = r"[\w.+\-]+@[\w\-]+(?:\.[\w\-]+)+"
 URL = (r"(?:https?://|www\.)[^\s<>\"')\]]+"
        r"|(?<![\w@.])[\w\-]+(?:\.[\w\-]+)*\.(?:" + TLD + r")(?![\w])(?:/[^\s<>\"')\]]*)?")
-PHONE = (r"(?<![\w.,+])(?:\+|00)[1-9]\d{0,2}[\s\u00a0()/.\-]*\d(?:[\s\u00a0()/.\-]{0,3}\d){5,12}(?!\d)"
+PHONE = (r"(?<![\w.,+])(?:\+|00)[1-9]\d{0,2}[ \u00a0()/.\-]*\d(?:[ \u00a0()/.\-]{0,3}\d){5,12}(?!\d)"
          r"|(?<![\w.,\-/])\(?0[1-9]\d{1,4}\)?[ /\-]{1,3}\d(?:[ \-]?\d){4,9}(?![\d.,]*\d)")
 IBAN = r"\b[A-Z]{2}\d{2}(?: ?[A-Z0-9]{4}){3,7}(?: ?[A-Z0-9]{1,3})?\b"
 VAT = r"\b(?:DE ?\d{9}|ATU ?\d{8}|FR ?[A-Z0-9]{2} ?\d{9}|NL ?\d{9}B\d{2}|IT ?\d{11}|PL ?\d{10}|BE ?0\d{9})\b"
@@ -85,6 +85,7 @@ class Plan:
         if self.notes not in ("clean", "remove"):
             raise PlanError('speaker_notes must be "clean" or "remove"')
         self.rules = []   # (priority, compiled regex, replacement or function, rule name)
+        self.exact = set()   # names that are also ordinary words, such as Prompt
         self.forms = []   # (form, placeholder), used by the checker
         self.numbers = []
         self._build()
@@ -103,7 +104,9 @@ class Plan:
         placeholder_of = {}
         for item in self.data.get("names", []):
             label = item["placeholder"].strip()
-            for form in item["forms"]:
+            exact = [f.strip() for f in item.get("exact_case", [])]
+            self.exact.update(exact)
+            for form in item.get("forms", []) + exact:
                 form = form.strip()
                 if letters(form) < 2:
                     raise PlanError(f'"{form}" is too short to search for safely')
@@ -112,12 +115,14 @@ class Plan:
                     raise PlanError(f'"{form}" is listed under both {placeholder_of[key]} and {label}')
                 self.forms.append((form, label))
         for form, label in self.forms:
-            if any(re.search(flexible(f), label, re.I) for f, _ in self.forms if letters(f) >= 4):
+            if any(re.search(flexible(f), label, re.I) for f, _ in self.forms if letters(f) >= 4 and f not in self.exact):
                 raise PlanError(f'The placeholder "{label}" itself contains a name from the plan')
         for form, label in self.forms:
             core = flexible(form)
             tail = r"(?P<gen>(?:['\u2019]s|s)(?!" + LETTER + "))?"
-            if letters(form) >= 6:
+            if form in self.exact:
+                rx = re.compile(f"(?<!{LETTER})(?:{flexible(form)}|{flexible(form.upper())}){tail}(?!{LETTER})")
+            elif letters(form) >= 6:
                 # Long names are also removed inside longer words, such as German compounds.
                 rx = re.compile(core + tail, re.I)
             elif letters(form) == 5:
@@ -170,23 +175,29 @@ class Plan:
         if not text or not any(c.isalnum() for c in text):
             return []
         found = []
+        # Some PDF fonts store a normal hyphen as a soft hyphen. Same length, so positions still fit.
+        plain = text.translate({0xAD: "-", 0x2010: "-", 0x2011: "-", 0xA0: " "})
         for prio, rx, new, rule in self.rules:
-            for m in rx.finditer(text):
+            for m in rx.finditer(plain if rule in PATTERNS else text):
                 if m.end() == m.start():
                     continue
                 label = new
                 if rule == "name":
                     if (m.groupdict().get("gen") or "")[:1] in ("'", "\u2019"):
                         label += "'s"
+                    # "supplier Nordwall" should not turn into "supplier Supplier 1"
+                    kind, _, number = label.partition(" ")
+                    if number and re.search(rf"(?<!\w){re.escape(kind)} $", text[:m.start()], re.I):
+                        label = number
                     if text[m.end():m.end() + 1].isalpha():
                         label += "-"
                     if text[max(0, m.start() - 1):m.start()].isalpha():
                         label = "-" + label
                 found.append((prio, Span(m.start(), m.end(), label, rule)))
         # A web address goes as a whole when any name is part of it.
-        for m in self.url.finditer(text):
+        for m in self.url.finditer(plain):
             low = squeeze(unquote(m.group()))
-            if any(squeeze(f) in low for f, _ in self.forms if letters(f) >= 3):
+            if any(squeeze(f) in low for f, _ in self.forms if letters(f) >= 3 and f not in self.exact):
                 found.append((0, Span(m.start(), m.end(), "[link]", "link")))
         found.sort(key=lambda x: (x[0], -(x[1].end - x[1].start), x[1].start))
         chosen = []

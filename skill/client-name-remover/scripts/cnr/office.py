@@ -225,12 +225,35 @@ def sheet_labels(parts):
     return labels
 
 
+def sheet_rows(root, shared, used):
+    """Each row as one line, so that a label and its figure stay together."""
+    for row in root.iter(f"{{{NS_S}}}row"):
+        cells = []
+        for c in row.iter(f"{{{NS_S}}}c"):
+            v = c.find(f"{{{NS_S}}}v")
+            if c.get("t") == "s" and v is not None and v.text and int(v.text) < len(shared):
+                used.add(int(v.text))
+                cells.append(shared[int(v.text)])
+            elif c.get("t") == "inlineStr":
+                cells.append("".join(t.text or "" for t in c.iter(f"{{{NS_S}}}t")))
+            elif v is not None and v.text:
+                cells.append(v.text)
+        if any(x.strip() for x in cells):
+            yield row.get("r", "?"), " | ".join(x for x in cells if x.strip())
+
+
 def read(data, prefix=""):
     """Return (texts, pictures, notices). Texts are (place, text) pairs from every part."""
     parts = open_package(data)
     labels = {**slide_labels(parts), **sheet_labels(parts)}
     texts, pictures, notices = [], [], []
-    for name in sorted(parts):
+    shared, used = [], set()
+    if "xl/sharedStrings.xml" in parts:
+        shared = ["".join(t.text or "" for t in si.iter(f"{{{NS_S}}}t")) for si in parse(parts["xl/sharedStrings.xml"]).iter(f"{{{NS_S}}}si")]
+    for name in sorted(parts, key=lambda n: (n == "xl/sharedStrings.xml", n)):
+        if name == "xl/sharedStrings.xml":       # text that no cell shows any more
+            texts += [(f"{prefix}unused text in the workbook", t) for i, t in enumerate(shared) if i not in used and t.strip()]
+            continue
         ext = extension(name)
         place = prefix + labels.get(name, name)
         if ext in OFFICE:
@@ -250,7 +273,12 @@ def read(data, prefix=""):
                         texts.append((f"{prefix}link in {labels.get(rels_source(name), rels_source(name))}", r.get("Target", "")))
                 continue
             grouped = set()
+            if name.startswith("xl/worksheets/"):
+                texts += [(f"{place}, row {n}", line) for n, line in sheet_rows(root, shared, used)]
+                grouped.update(el for c in root.iter(f"{{{NS_S}}}c") for el in c.iter() if el.tag != f"{{{NS_S}}}f")
             for _, leaves in text_groups(root):
+                if leaves[0] in grouped:
+                    continue
                 grouped.update(leaves)
                 texts.append((place, joined(leaves)))
             for drawn in root.iter(f"{{{NS_A}}}custGeom"):
@@ -260,7 +288,9 @@ def read(data, prefix=""):
             for el in root.iter():
                 if not isinstance(el.tag, str):
                     continue
-                if el not in grouped and el.text and el.text.strip() and not is_index_node(el):
+                if "/drawings/" in name and el not in grouped and not re.search(r"[^\W\d_]{3}", el.text or ""):
+                    pass       # positions and sizes
+                elif el not in grouped and el.text and el.text.strip() and not is_index_node(el):
                     header = etree.QName(el).localname.endswith(("Header", "Footer"))
                     texts.append((place, re.sub(r'&(?:[LCRBIUESXY]|"[^"]*"|\d+|K[0-9A-F]{6})', " ", el.text).strip() if header else el.text))
                 for key, value in el.attrib.items():
@@ -310,6 +340,9 @@ class Cleaner:
                 raise Blocked(f'{self.prefix}This file uses the "Strict Open XML" format. Save it as a normal file first.')
         for name in [n for n in self.parts if DROP.match(n) or (self.plan.notes == "remove" and n.startswith("ppt/notesSlides/"))]:
             if not name.endswith(".rels"):
+                if re.search(r"comments", name, re.I) and name.endswith(".xml"):
+                    for _, leaves in text_groups(parse(self.parts[name])):
+                        self.note("comment", joined(leaves), "removed", "comment")
                 self.drop(name)
         for name in [n for n in self.parts if n.endswith(".vml")]:   # drawings that only hold comment boxes
             kinds = re.findall(rb'ObjectType="(\w+)"', self.parts[name])
