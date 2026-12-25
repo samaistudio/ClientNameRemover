@@ -99,3 +99,7 @@ Pictures become grey boxes unless you say that a picture is fine. Exact figures 
 - PDF work uses PyMuPDF, which has an AGPL or commercial licence. A company should check that before using it.
 
 Why I built this version and not another one: [docs/decision.md](docs/decision.md).
+
+## Licence
+
+The code in this repo is under the [MIT licence](LICENSE). It uses PyMuPDF for PDF files, which is a separate package under AGPL or a commercial licence. Whoever passes on or hosts the tool together with PyMuPDF has to follow that licence too. Project by Sam Zeidi.
